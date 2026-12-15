@@ -1,0 +1,4655 @@
+[
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.",
+    "response": "{\"molecules\":[{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C)C(=O)O\",\"formula\":\"C12H16N2O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](Cc1ccccc1)C(=O)O\",\"formula\":\"C16H16N2O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CO)C(=O)O\",\"formula\":\"C11H16N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(=O)O)C(=O)O\",\"formula\":\"C12H16N2O6S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCO)C(=O)O\",\"formula\":\"C12H18N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C(C)O)C(=O)O\",\"formula\":\"C12H18N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C#N)C(=O)O\",\"formula\":\"C11H13N3O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O\",\"formula\":\"C11H15FN2O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCl)C(=O)O\",\"formula\":\"C11H15ClN2O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCBr)C(=O)O\",\"formula\":\"C11H15BrN2O4S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C)C(=O)O",
+          "formula": "C12H16N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+          "formula": "C16H16N2O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(Cc1ccccc1)C(=O)O",
+        "formula": "C17H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CO)C(=O)O",
+          "formula": "C11H16N2O5S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CO)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CO)C(=O)O",
+        "formula": "C11H14N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(=O)O)C(=O)O",
+          "formula": "C12H16N2O6S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(=O)O)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CC(=O)O)C(=O)O",
+        "formula": "C12H14N2O7S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCO)C(=O)O",
+          "formula": "C12H18N2O5S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCO)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCO)C(=O)O",
+        "formula": "C12H16N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C(C)O)C(=O)O",
+          "formula": "C12H18N2O5S"
+        },
+        "smiles": "CC(O)[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(O)C(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C12H16N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C#N)C(=O)O",
+          "formula": "C11H13N3O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C#N)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(C#N)C(=O)O",
+        "formula": "C11H11N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O",
+          "formula": "C11H15FN2O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCF)C(=O)O",
+        "formula": "C12H15FN2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCl)C(=O)O",
+          "formula": "C11H15ClN2O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCl)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCCl)C(=O)O",
+        "formula": "C12H15ClN2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCBr)C(=O)O",
+          "formula": "C11H15BrN2O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCBr)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCBr)C(=O)O",
+        "formula": "C12H15BrN2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](Cc1ccccc1)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CO)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(=O)O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCO)C(=O)O; CC(O)[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C#N)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCl)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCBr)C(=O)O",
+    "response": "{\"molecules\":[{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC#CC)C(=O)O\",\"formula\":\"C12H14N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCOCC)C(=O)O\",\"formula\":\"C12H18N2O6S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(C)O)C(=O)O\",\"formula\":\"C12H18N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCN)C(=O)O\",\"formula\":\"C11H17N3O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCOC)C(=O)O\",\"formula\":\"C12H17N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(C)C)C(=O)O\",\"formula\":\"C13H21N2O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCC#N)C(=O)O\",\"formula\":\"C12H16N3O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCO)C(=O)O\",\"formula\":\"C12H18N2O5S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O\",\"formula\":\"C11H15FN2O4S\"},{\"smiles\":\"C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(C)N)C(=O)O\",\"formula\":\"C12H20N3O4S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC#CC)C(=O)O",
+          "formula": "C12H14N2O5S"
+        },
+        "smiles": "CC#CC[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC#CCC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C14H16N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCOCC)C(=O)O",
+          "formula": "C12H18N2O6S"
+        },
+        "smiles": "CCOCC[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CCOCCC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C14H20N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(C)O)C(=O)O",
+          "formula": "C12H18N2O5S"
+        },
+        "smiles": "CC(O)C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(O)CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C13H18N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCN)C(=O)O",
+          "formula": "C11H17N3O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCN)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCN)C(=O)O",
+        "formula": "C12H17N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCOC)C(=O)O",
+          "formula": "C12H17N2O5S"
+        },
+        "smiles": "COCC[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "COCCC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C13H18N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(C)C)C(=O)O",
+          "formula": "C13H21N2O4S"
+        },
+        "smiles": "CC(C)C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(C)CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C14H20N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCC#N)C(=O)O",
+          "formula": "C12H16N3O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCC#N)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCC#N)C(=O)O",
+        "formula": "C13H15N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCO)C(=O)O",
+          "formula": "C12H18N2O5S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCO)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCCO)C(=O)O",
+        "formula": "C13H18N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O",
+          "formula": "C11H15FN2O4S"
+        },
+        "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O",
+        "graph": "CC1SC2NC(=O)C(C2=O)C1C(=O)NC(CCF)C(=O)O",
+        "formula": "C12H15FN2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(C)N)C(=O)O",
+          "formula": "C12H20N3O4S"
+        },
+        "smiles": "CC(N)C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(N)CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C13H19N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](Cc1ccccc1)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CO)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CC(=O)O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCO)C(=O)O; CC(O)[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](C#N)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCF)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCl)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCBr)C(=O)O; CC#CC[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; CCOCC[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; CC(O)C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCN)C(=O)O; COCC[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; CC(C)C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCC#N)C(=O)O; C[C@H]1S[C@@H]2NC(=O)C(C2=O)C1C(=O)N[C@@H](CCCO)C(=O)O; CC(N)C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+    "response": "{\"molecules\":[{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O\",\"formula\":\"C8H10N2O4S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "C[C@H](NC(=O)C1C2C(=O)N[C@@H](S[C@@H]1C)C2=O)C(=O)O",
+        "graph": "CC(NC(=O)C1C(C)SC2NC(=O)C1C2=O)C(=O)O",
+        "formula": "C11H14N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C\",\n      \"formula\": \"C16H20N2O4S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C(C)(C)C\",\n      \"formula\": \"C19H26N2O5S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)OC\",\n      \"formula\": \"C13H18N2O5S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=CC=C1\",\n      \"formula\": \"C17H18N2O4S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=CC=C1C\",\n      \"formula\": \"C18H20N2O4S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC(=O)O\",\n      \"formula\": \"C15H18N2O6S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(O)C=C1\",\n      \"formula\": \"C17H20N2O6S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(F)C=C1\",\n      \"formula\": \"C16H18FN2O4S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(N)C=C1\",\n      \"formula\": \"C17H21N3O4S\"\n    },\n    {\n      \"smiles\": \"[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(C#N)C=C1\",\n      \"formula\": \"C16H18N2O4S\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C",
+          "formula": "C16H20N2O4S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C",
+        "graph": "CC(=O)NC(C)C(=O)N1C(=O)C2CCC1N2C(=O)C(C)C",
+        "formula": "C14H21N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C(C)(C)C",
+          "formula": "C19H26N2O5S"
+        },
+        "smiles": "CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)C(C)(C)C)C2=O",
+        "graph": "CC(C)C(=O)N1C2CCC1N(C(=O)C(C)NC(=O)C(C)(C)C)C2=O",
+        "formula": "C17H27N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)OC",
+          "formula": "C13H18N2O5S"
+        },
+        "smiles": "COC(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C",
+        "graph": "COC(=O)NC(C)C(=O)N1C(=O)C2CCC1N2C(=O)C(C)C",
+        "formula": "C14H21N3O5",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=CC=C1",
+          "formula": "C17H18N2O4S"
+        },
+        "smiles": "CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccccc1)C2=O",
+        "graph": "CC(C)C(=O)N1C2CCC1N(C(=O)C(C)NC(=O)c1ccccc1)C2=O",
+        "formula": "C19H23N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=CC=C1C",
+          "formula": "C18H20N2O4S"
+        },
+        "smiles": "Cc1ccccc1C(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C",
+        "graph": "Cc1ccccc1C(=O)NC(C)C(=O)N1C(=O)C2CCC1N2C(=O)C(C)C",
+        "formula": "C20H25N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC(=O)O",
+          "formula": "C15H18N2O6S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(O)C=C1",
+          "formula": "C17H20N2O6S"
+        },
+        "smiles": "CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(O)cc1)C2=O",
+        "graph": "CC(C)C(=O)N1C2CCC1N(C(=O)C(C)NC(=O)c1ccc(O)cc1)C2=O",
+        "formula": "C19H23N3O5",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(F)C=C1",
+          "formula": "C16H18FN2O4S"
+        },
+        "smiles": "CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(F)cc1)C2=O",
+        "graph": "CC(C)C(=O)N1C2CCC1N(C(=O)C(C)NC(=O)c1ccc(F)cc1)C2=O",
+        "formula": "C19H22FN3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(N)C=C1",
+          "formula": "C17H21N3O4S"
+        },
+        "smiles": "CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(N)cc1)C2=O",
+        "graph": "CC(C)C(=O)N1C2CCC1N(C(=O)C(C)NC(=O)c1ccc(N)cc1)C2=O",
+        "formula": "C19H24N4O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "[H][C@@]12CC[C@]([H])(N1C(=O)[C@@H](C)C)C(=O)N2C(=O)[C@@H](C)NC(=O)C1=CC=C(C#N)C=C1",
+          "formula": "C16H18N2O4S"
+        },
+        "smiles": "CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(C#N)cc1)C2=O",
+        "graph": "CC(C)C(=O)N1C2CCC1N(C(=O)C(C)NC(=O)c1ccc(C#N)cc1)C2=O",
+        "formula": "C20H22N4O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)C(C)(C)C)C2=O; COC(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccccc1)C2=O; Cc1ccccc1C(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(O)cc1)C2=O; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(F)cc1)C2=O; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(N)cc1)C2=O; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(C#N)cc1)C2=O",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C\",\n      \"formula\": \"C15H19N3O4S\"\n    },\n    {\n      \"smiles\": \"Cc1ccccc1C(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C\",\n      \"formula\": \"C18H21N3O4S\"\n    },\n    {\n      \"smiles\": \"O=C(N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C)C\",\n      \"formula\": \"C16H21N3O5S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=C(O)C=CC=C3)C2=O)C\",\n      \"formula\": \"C15H19N3O5S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=C(C)C=CC=C3)C2=O)C\",\n      \"formula\": \"C17H23N3O4S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=C(C)C(=O)OC)C2=O)C\",\n      \"formula\": \"C16H21N3O6S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=NC4=CC=CC=C4N=C3)C2=O)C\",\n      \"formula\": \"C17H19N5O3S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC(=C[N+]([O-])=C3)C)C2=O)C\",\n      \"formula\": \"C15H18N2NaO7S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC(=C(C(=O)O)C=C3)C)C2=O)C\",\n      \"formula\": \"C17H23N3O7S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=C(C=C3)C#N)C2=O)C\",\n      \"formula\": \"C16H20N4O3S\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C",
+          "formula": "C15H19N3O4S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1)C2=O",
+        "formula": "C17H19N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "Cc1ccccc1C(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C",
+          "formula": "C18H21N3O4S"
+        },
+        "smiles": "Cc1ccccc1C(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O",
+        "graph": "Cc1ccccc1C(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1)C2=O",
+        "formula": "C23H23N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "O=C(N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C)C",
+          "formula": "C16H21N3O5S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1)C2=O",
+        "formula": "C17H19N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=C(O)C=CC=C3)C2=O)C",
+          "formula": "C15H19N3O5S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1O)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1O)C2=O",
+        "formula": "C17H19N3O5",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=C(C)C=CC=C3)C2=O)C",
+          "formula": "C17H23N3O4S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1C)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1C)C2=O",
+        "formula": "C18H21N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=C(C)C(=O)OC)C2=O)C",
+          "formula": "C16H21N3O6S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=NC4=CC=CC=C4N=C3)C2=O)C",
+          "formula": "C17H19N5O3S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1cnc3ccccc3n1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1cnc3ccccc3n1)C2=O",
+        "formula": "C19H19N5O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC(=C[N+]([O-])=C3)C)C2=O)C",
+          "formula": "C15H18N2NaO7S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1cc(C)c[n+]([O-])c1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1cc(C)c[n+]([O-])c1)C2=O",
+        "formula": "C17H20N4O5",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC(=C(C(=O)O)C=C3)C)C2=O)C",
+          "formula": "C17H23N3O7S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccc(C(=O)O)c(C)c1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccc(C(=O)O)c(C)c1)C2=O",
+        "formula": "C19H21N3O6",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=C(C=C3)C#N)C2=O)C",
+          "formula": "C16H20N4O3S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccc(C#N)cc1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccc(C#N)cc1)C2=O",
+        "formula": "C18H18N4O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)C(C)(C)C)C2=O; COC(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccccc1)C2=O; Cc1ccccc1C(=O)N[C@H](C)C(=O)N1C(=O)[C@@H]2CC[C@@H]1N2C(=O)C(C)C; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(O)cc1)C2=O; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(F)cc1)C2=O; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(N)cc1)C2=O; CC(C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)[C@@H](C)NC(=O)c1ccc(C#N)cc1)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O; Cc1ccccc1C(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1O)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1C)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1cnc3ccccc3n1)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1cc(C)c[n+]([O-])c1)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccc(C(=O)O)c(C)c1)C2=O; CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccc(C#N)cc1)C2=O",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C\",\n      \"formula\": \"C16H20N2O4S\"\n    },\n    {\n      \"smiles\": \"CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C\",\n      \"formula\": \"C16H20N2O4S\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C",
+          "formula": "C16H20N2O4S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1)C2=O",
+        "formula": "C17H19N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H](C(=O)N1[C@H]2CC[C@H]1N(C(=O)C3=CC=CC=C3)C2=O)C",
+          "formula": "C16H20N2O4S"
+        },
+        "smiles": "CC(=O)N[C@H](C)C(=O)N1[C@H]2CC[C@H]1N(C(=O)c1ccccc1)C2=O",
+        "graph": "CC(=O)NC(C)C(=O)N1C2CCC1N(C(=O)c1ccccc1)C2=O",
+        "formula": "C17H19N3O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "spices",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.",
+    "response": "{\"molecules\":[{\"smiles\":\"COc1ccc(CC(=O)O)cc1O\",\"formula\":\"C9H10O4\"},{\"smiles\":\"COc1cc(CC=C(C)C)ccc1O\",\"formula\":\"C11H14O2\"},{\"smiles\":\"COc1ccc(CC=O)cc1O\",\"formula\":\"C9H10O3\"},{\"smiles\":\"COc1ccc(CC(C)CO)cc1O\",\"formula\":\"C10H14O3\"},{\"smiles\":\"COc1ccc(CC(C)C=O)cc1O\",\"formula\":\"C10H12O3\"},{\"smiles\":\"COc1ccc(CC(C)COC)cc1O\",\"formula\":\"C11H16O3\"},{\"smiles\":\"COc1ccc(C=CC(=O)O)cc1O\",\"formula\":\"C10H10O4\"},{\"smiles\":\"COc1ccc(CC(C)CCO)cc1O\",\"formula\":\"C11H16O3\"},{\"smiles\":\"COc1ccc(CC=CCO)cc1O\",\"formula\":\"C10H12O3\"},{\"smiles\":\"COc1ccc(C=C(C)C=O)cc1O\",\"formula\":\"C10H10O3\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(=O)O)cc1O",
+          "formula": "C9H10O4"
+        },
+        "smiles": "COc1ccc(CC(=O)O)cc1O",
+        "graph": "COc1ccc(CC(=O)O)cc1O",
+        "formula": "C9H10O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CC=C(C)C)ccc1O",
+          "formula": "C11H14O2"
+        },
+        "smiles": "COc1cc(CC=C(C)C)ccc1O",
+        "graph": "COc1cc(CC=C(C)C)ccc1O",
+        "formula": "C12H16O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC=O)cc1O",
+          "formula": "C9H10O3"
+        },
+        "smiles": "COc1ccc(CC=O)cc1O",
+        "graph": "COc1ccc(CC=O)cc1O",
+        "formula": "C9H10O3",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(C)CO)cc1O",
+          "formula": "C10H14O3"
+        },
+        "smiles": "COc1ccc(CC(C)CO)cc1O",
+        "graph": "COc1ccc(CC(C)CO)cc1O",
+        "formula": "C11H16O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(C)C=O)cc1O",
+          "formula": "C10H12O3"
+        },
+        "smiles": "COc1ccc(CC(C)C=O)cc1O",
+        "graph": "COc1ccc(CC(C)C=O)cc1O",
+        "formula": "C11H14O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(C)COC)cc1O",
+          "formula": "C11H16O3"
+        },
+        "smiles": "COCC(C)Cc1ccc(OC)c(O)c1",
+        "graph": "COCC(C)Cc1ccc(OC)c(O)c1",
+        "formula": "C12H18O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(C=CC(=O)O)cc1O",
+          "formula": "C10H10O4"
+        },
+        "smiles": "COc1ccc(C=CC(=O)O)cc1O",
+        "graph": "COc1ccc(C=CC(=O)O)cc1O",
+        "formula": "C10H10O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(C)CCO)cc1O",
+          "formula": "C11H16O3"
+        },
+        "smiles": "COc1ccc(CC(C)CCO)cc1O",
+        "graph": "COc1ccc(CC(C)CCO)cc1O",
+        "formula": "C12H18O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC=CCO)cc1O",
+          "formula": "C10H12O3"
+        },
+        "smiles": "COc1ccc(CC=CCO)cc1O",
+        "graph": "COc1ccc(CC=CCO)cc1O",
+        "formula": "C11H14O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(C=C(C)C=O)cc1O",
+          "formula": "C10H10O3"
+        },
+        "smiles": "COc1ccc(C=C(C)C=O)cc1O",
+        "graph": "COc1ccc(C=C(C)C=O)cc1O",
+        "formula": "C11H12O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "spices",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: COc1ccc(CC(=O)O)cc1O; COc1cc(CC=C(C)C)ccc1O; COc1ccc(CC=O)cc1O; COc1ccc(CC(C)CO)cc1O; COc1ccc(CC(C)C=O)cc1O; COCC(C)Cc1ccc(OC)c(O)c1; COc1ccc(C=CC(=O)O)cc1O; COc1ccc(CC(C)CCO)cc1O; COc1ccc(CC=CCO)cc1O; COc1ccc(C=C(C)C=O)cc1O",
+    "response": "{\"molecules\":[{\"smiles\":\"COc1cc(CC(O)C=O)ccc1O\",\"formula\":\"C9H10O4\"},{\"smiles\":\"COc1ccc(CC(=O)OCC)cc1O\",\"formula\":\"C10H12O5\"},{\"smiles\":\"COc1cc(C=CC(=O)O)ccc1O\",\"formula\":\"C9H8O4\"},{\"smiles\":\"COc1ccc(CC(O)CO)cc1O\",\"formula\":\"C9H12O4\"},{\"smiles\":\"COc1cc(CC=O)ccc1OC\",\"formula\":\"C10H12O3\"},{\"smiles\":\"COc1ccc(CCNCC=O)cc1O\",\"formula\":\"C10H13NO3\"},{\"smiles\":\"COc1cc(C(O)C=CC=O)ccc1O\",\"formula\":\"C9H10O5\"},{\"smiles\":\"COc1ccc(CC(=O)N)cc1O\",\"formula\":\"C8H9NO3\"},{\"smiles\":\"COc1cc(CCOC=O)ccc1O\",\"formula\":\"C9H10O4\"},{\"smiles\":\"COc1ccc(CC=CC(O)C)cc1O\",\"formula\":\"C10H12O3\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "COc1cc(CC(O)C=O)ccc1O",
+          "formula": "C9H10O4"
+        },
+        "smiles": "COc1cc(CC(O)C=O)ccc1O",
+        "graph": "COc1cc(CC(O)C=O)ccc1O",
+        "formula": "C10H12O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(=O)OCC)cc1O",
+          "formula": "C10H12O5"
+        },
+        "smiles": "CCOC(=O)Cc1ccc(OC)c(O)c1",
+        "graph": "CCOC(=O)Cc1ccc(OC)c(O)c1",
+        "formula": "C11H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(C=CC(=O)O)ccc1O",
+          "formula": "C9H8O4"
+        },
+        "smiles": "COc1cc(C=CC(=O)O)ccc1O",
+        "graph": "COc1cc(C=CC(=O)O)ccc1O",
+        "formula": "C10H10O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(O)CO)cc1O",
+          "formula": "C9H12O4"
+        },
+        "smiles": "COc1ccc(CC(O)CO)cc1O",
+        "graph": "COc1ccc(CC(O)CO)cc1O",
+        "formula": "C10H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CC=O)ccc1OC",
+          "formula": "C10H12O3"
+        },
+        "smiles": "COc1ccc(CC=O)cc1OC",
+        "graph": "COc1ccc(CC=O)cc1OC",
+        "formula": "C10H12O3",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CCNCC=O)cc1O",
+          "formula": "C10H13NO3"
+        },
+        "smiles": "COc1ccc(CCNCC=O)cc1O",
+        "graph": "COc1ccc(CCNCC=O)cc1O",
+        "formula": "C11H15NO3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(C(O)C=CC=O)ccc1O",
+          "formula": "C9H10O5"
+        },
+        "smiles": "COc1cc(C(O)C=CC=O)ccc1O",
+        "graph": "COc1cc(C(O)C=CC=O)ccc1O",
+        "formula": "C11H12O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(=O)N)cc1O",
+          "formula": "C8H9NO3"
+        },
+        "smiles": "COc1ccc(CC(N)=O)cc1O",
+        "graph": "COc1ccc(CC(N)=O)cc1O",
+        "formula": "C9H11NO3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CCOC=O)ccc1O",
+          "formula": "C9H10O4"
+        },
+        "smiles": "COc1cc(CCOC=O)ccc1O",
+        "graph": "COc1cc(CCOC=O)ccc1O",
+        "formula": "C10H12O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC=CC(O)C)cc1O",
+          "formula": "C10H12O3"
+        },
+        "smiles": "COc1ccc(CC=CC(C)O)cc1O",
+        "graph": "COc1ccc(CC=CC(C)O)cc1O",
+        "formula": "C12H16O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "spices",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: COc1ccc(CC(=O)O)cc1O; COc1cc(CC=C(C)C)ccc1O; COc1ccc(CC=O)cc1O; COc1ccc(CC(C)CO)cc1O; COc1ccc(CC(C)C=O)cc1O; COCC(C)Cc1ccc(OC)c(O)c1; COc1ccc(C=CC(=O)O)cc1O; COc1ccc(CC(C)CCO)cc1O; COc1ccc(CC=CCO)cc1O; COc1ccc(C=C(C)C=O)cc1O; COc1cc(CC(O)C=O)ccc1O; CCOC(=O)Cc1ccc(OC)c(O)c1; COc1cc(C=CC(=O)O)ccc1O; COc1ccc(CC(O)CO)cc1O; COc1ccc(CC=O)cc1OC; COc1ccc(CCNCC=O)cc1O; COc1cc(C(O)C=CC=O)ccc1O; COc1ccc(CC(N)=O)cc1O; COc1cc(CCOC=O)ccc1O; COc1ccc(CC=CC(C)O)cc1O",
+    "response": "{\"molecules\":[{\"smiles\":\"COc1cc(CCOCC=O)ccc1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1ccc(CC(=O)NCCO)cc1O\",\"formula\":\"C10H13NO4\"},{\"smiles\":\"COc1cc(CC(C)O)ccc1OC\",\"formula\":\"C10H14O3\"},{\"smiles\":\"COc1cc(CC=C(C)O)ccc1O\",\"formula\":\"C10H14O3\"},{\"smiles\":\"COc1ccc(CCOCCO)cc1O\",\"formula\":\"C10H14O4\"},{\"smiles\":\"COc1cc(C/C=C/CO)ccc1O\",\"formula\":\"C10H14O3\"},{\"smiles\":\"COc1ccc(CC(=O)OC)cc1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1cc(CC(C)COC)ccc1O\",\"formula\":\"C11H16O3\"},{\"smiles\":\"COc1ccc(CCOC(=O)C)cc1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1cc(CC=CCO)ccc1OC\",\"formula\":\"C10H14O3\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "COc1cc(CCOCC=O)ccc1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1cc(CCOCC=O)ccc1O",
+        "graph": "COc1cc(CCOCC=O)ccc1O",
+        "formula": "C11H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(=O)NCCO)cc1O",
+          "formula": "C10H13NO4"
+        },
+        "smiles": "COc1ccc(CC(=O)NCCO)cc1O",
+        "graph": "COc1ccc(CC(=O)NCCO)cc1O",
+        "formula": "C11H15NO4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CC(C)O)ccc1OC",
+          "formula": "C10H14O3"
+        },
+        "smiles": "COc1ccc(CC(C)O)cc1OC",
+        "graph": "COc1ccc(CC(C)O)cc1OC",
+        "formula": "C11H16O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CC=C(C)O)ccc1O",
+          "formula": "C10H14O3"
+        },
+        "smiles": "COc1cc(CC=C(C)O)ccc1O",
+        "graph": "COc1cc(CC=C(C)O)ccc1O",
+        "formula": "C11H14O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CCOCCO)cc1O",
+          "formula": "C10H14O4"
+        },
+        "smiles": "COc1ccc(CCOCCO)cc1O",
+        "graph": "COc1ccc(CCOCCO)cc1O",
+        "formula": "C11H16O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(C/C=C/CO)ccc1O",
+          "formula": "C10H14O3"
+        },
+        "smiles": "COc1cc(C/C=C/CO)ccc1O",
+        "graph": "COc1cc(CC=CCO)ccc1O",
+        "formula": "C11H14O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CC(=O)OC)cc1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COC(=O)Cc1ccc(OC)c(O)c1",
+        "graph": "COC(=O)Cc1ccc(OC)c(O)c1",
+        "formula": "C10H12O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CC(C)COC)ccc1O",
+          "formula": "C11H16O3"
+        },
+        "smiles": "COCC(C)Cc1ccc(O)c(OC)c1",
+        "graph": "COCC(C)Cc1ccc(O)c(OC)c1",
+        "formula": "C12H18O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1ccc(CCOC(=O)C)cc1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1ccc(CCOC(C)=O)cc1O",
+        "graph": "COc1ccc(CCOC(C)=O)cc1O",
+        "formula": "C11H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(CC=CCO)ccc1OC",
+          "formula": "C10H14O3"
+        },
+        "smiles": "COc1ccc(CC=CCO)cc1OC",
+        "graph": "COc1ccc(CC=CCO)cc1OC",
+        "formula": "C12H16O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "spices",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"OCC1=CC=C(C=C1)C(=O)O\",\n      \"formula\": \"C9H10O3\"\n    },\n    {\n      \"smiles\": \"COC1=CC=C(C=C1)C(=O)O\",\n      \"formula\": \"C8H8O3\"\n    },\n    {\n      \"smiles\": \"CC(O)C1=CC=C(C=C1)C(=O)O\",\n      \"formula\": \"C10H12O3\"\n    },\n    {\n      \"smiles\": \"CC(=O)OC1=CC=C(C=C1)C(=O)O\",\n      \"formula\": \"C10H10O4\"\n    },\n    {\n      \"smiles\": \"CC(=O)C1=CC=C(C=C1)C(=O)O\",\n      \"formula\": \"C10H10O3\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(COc2ccccc2)cc1\",\n      \"formula\": \"C15H14O4\"\n    },\n    {\n      \"smiles\": \"CC(=O)C1=CC=C(C=C1)OC2=CC=CC=C2\",\n      \"formula\": \"C16H16O2\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(C(=O)O)cc1\",\n      \"formula\": \"C9H8O4\"\n    },\n    {\n      \"smiles\": \"CC(=O)C1=CC=C(C=C1)C(=O)OC\",\n      \"formula\": \"C10H12O3\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(C#Cc2ccccc2)cc1\",\n      \"formula\": \"C15H12O2\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "OCC1=CC=C(C=C1)C(=O)O",
+          "formula": "C9H10O3"
+        },
+        "smiles": "O=C(O)c1ccc(CO)cc1",
+        "graph": "O=C(O)c1ccc(CO)cc1",
+        "formula": "C8H8O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "COC1=CC=C(C=C1)C(=O)O",
+          "formula": "C8H8O3"
+        },
+        "smiles": "COc1ccc(C(=O)O)cc1",
+        "graph": "COc1ccc(C(=O)O)cc1",
+        "formula": "C8H8O3",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(O)C1=CC=C(C=C1)C(=O)O",
+          "formula": "C10H12O3"
+        },
+        "smiles": "CC(O)c1ccc(C(=O)O)cc1",
+        "graph": "CC(O)c1ccc(C(=O)O)cc1",
+        "formula": "C9H10O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)OC1=CC=C(C=C1)C(=O)O",
+          "formula": "C10H10O4"
+        },
+        "smiles": "CC(=O)Oc1ccc(C(=O)O)cc1",
+        "graph": "CC(=O)Oc1ccc(C(=O)O)cc1",
+        "formula": "C9H8O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)C1=CC=C(C=C1)C(=O)O",
+          "formula": "C10H10O3"
+        },
+        "smiles": "CC(=O)c1ccc(C(=O)O)cc1",
+        "graph": "CC(=O)c1ccc(C(=O)O)cc1",
+        "formula": "C9H8O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(COc2ccccc2)cc1",
+          "formula": "C15H14O4"
+        },
+        "smiles": "O=C(O)c1ccc(COc2ccccc2)cc1",
+        "graph": "O=C(O)c1ccc(COc2ccccc2)cc1",
+        "formula": "C14H12O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)C1=CC=C(C=C1)OC2=CC=CC=C2",
+          "formula": "C16H16O2"
+        },
+        "smiles": "CC(=O)c1ccc(Oc2ccccc2)cc1",
+        "graph": "CC(=O)c1ccc(Oc2ccccc2)cc1",
+        "formula": "C14H12O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C(=O)O)cc1",
+          "formula": "C9H8O4"
+        },
+        "smiles": "O=C(O)c1ccc(C(=O)O)cc1",
+        "graph": "O=C(O)c1ccc(C(=O)O)cc1",
+        "formula": "C8H6O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)C1=CC=C(C=C1)C(=O)OC",
+          "formula": "C10H12O3"
+        },
+        "smiles": "COC(=O)c1ccc(C(C)=O)cc1",
+        "graph": "COC(=O)c1ccc(C(C)=O)cc1",
+        "formula": "C10H10O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C#Cc2ccccc2)cc1",
+          "formula": "C15H12O2"
+        },
+        "smiles": "O=C(O)c1ccc(C#Cc2ccccc2)cc1",
+        "graph": "O=C(O)c1ccc(C#Cc2ccccc2)cc1",
+        "formula": "C15H10O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "spices",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: O=C(O)c1ccc(CO)cc1; COc1ccc(C(=O)O)cc1; CC(O)c1ccc(C(=O)O)cc1; CC(=O)Oc1ccc(C(=O)O)cc1; CC(=O)c1ccc(C(=O)O)cc1; O=C(O)c1ccc(COc2ccccc2)cc1; CC(=O)c1ccc(Oc2ccccc2)cc1; O=C(O)c1ccc(C(=O)O)cc1; COC(=O)c1ccc(C(C)=O)cc1; O=C(O)c1ccc(C#Cc2ccccc2)cc1",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"O=C(O)c1ccc(C(=O)Nc2cccc(O)c2)cc1\",\n      \"formula\": \"C15H13NO5\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(COc2ccccc2CO)cc1\",\n      \"formula\": \"C16H16O4\"\n    },\n    {\n      \"smiles\": \"CC(=O)Oc1ccc(C#Cc2ccccc2)cc1\",\n      \"formula\": \"C17H14O3\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(C(=O)COc2ccccc2)cc1\",\n      \"formula\": \"C16H14O5\"\n    },\n    {\n      \"smiles\": \"CC(=O)c1ccc(C(=O)O)cc1\",\n      \"formula\": \"C10H10O4\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(COc2c(O)cccc2)cc1\",\n      \"formula\": \"C15H14O5\"\n    },\n    {\n      \"smiles\": \"CC(O)c1ccc(C(=O)Oc2ccccc2)cc1\",\n      \"formula\": \"C15H16O4\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(C(C)(C)Oc2ccccc2)cc1\",\n      \"formula\": \"C16H16O4\"\n    },\n    {\n      \"smiles\": \"CC(=O)c1ccc(C(=O)Nc2cccc(Cl)c2)cc1\",\n      \"formula\": \"C15H13ClNO3\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(COc2c(C)cccc2O)cc1\",\n      \"formula\": \"C16H16O5\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C(=O)Nc2cccc(O)c2)cc1",
+          "formula": "C15H13NO5"
+        },
+        "smiles": "O=C(O)c1ccc(C(=O)Nc2cccc(O)c2)cc1",
+        "graph": "O=C(O)c1ccc(C(=O)Nc2cccc(O)c2)cc1",
+        "formula": "C14H11NO4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(COc2ccccc2CO)cc1",
+          "formula": "C16H16O4"
+        },
+        "smiles": "O=C(O)c1ccc(COc2ccccc2CO)cc1",
+        "graph": "O=C(O)c1ccc(COc2ccccc2CO)cc1",
+        "formula": "C15H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)Oc1ccc(C#Cc2ccccc2)cc1",
+          "formula": "C17H14O3"
+        },
+        "smiles": "CC(=O)Oc1ccc(C#Cc2ccccc2)cc1",
+        "graph": "CC(=O)Oc1ccc(C#Cc2ccccc2)cc1",
+        "formula": "C16H12O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C(=O)COc2ccccc2)cc1",
+          "formula": "C16H14O5"
+        },
+        "smiles": "O=C(O)c1ccc(C(=O)COc2ccccc2)cc1",
+        "graph": "O=C(O)c1ccc(C(=O)COc2ccccc2)cc1",
+        "formula": "C15H12O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)c1ccc(C(=O)O)cc1",
+          "formula": "C10H10O4"
+        },
+        "smiles": "CC(=O)c1ccc(C(=O)O)cc1",
+        "graph": "CC(=O)c1ccc(C(=O)O)cc1",
+        "formula": "C9H8O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(COc2c(O)cccc2)cc1",
+          "formula": "C15H14O5"
+        },
+        "smiles": "O=C(O)c1ccc(COc2ccccc2O)cc1",
+        "graph": "O=C(O)c1ccc(COc2ccccc2O)cc1",
+        "formula": "C14H12O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(O)c1ccc(C(=O)Oc2ccccc2)cc1",
+          "formula": "C15H16O4"
+        },
+        "smiles": "CC(O)c1ccc(C(=O)Oc2ccccc2)cc1",
+        "graph": "CC(O)c1ccc(C(=O)Oc2ccccc2)cc1",
+        "formula": "C15H14O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C(C)(C)Oc2ccccc2)cc1",
+          "formula": "C16H16O4"
+        },
+        "smiles": "CC(C)(Oc1ccccc1)c1ccc(C(=O)O)cc1",
+        "graph": "CC(C)(Oc1ccccc1)c1ccc(C(=O)O)cc1",
+        "formula": "C16H16O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)c1ccc(C(=O)Nc2cccc(Cl)c2)cc1",
+          "formula": "C15H13ClNO3"
+        },
+        "smiles": "CC(=O)c1ccc(C(=O)Nc2cccc(Cl)c2)cc1",
+        "graph": "CC(=O)c1ccc(C(=O)Nc2cccc(Cl)c2)cc1",
+        "formula": "C15H12ClNO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(COc2c(C)cccc2O)cc1",
+          "formula": "C16H16O5"
+        },
+        "smiles": "Cc1cccc(O)c1OCc1ccc(C(=O)O)cc1",
+        "graph": "Cc1cccc(O)c1OCc1ccc(C(=O)O)cc1",
+        "formula": "C15H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "spices",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: O=C(O)c1ccc(CO)cc1; COc1ccc(C(=O)O)cc1; CC(O)c1ccc(C(=O)O)cc1; CC(=O)Oc1ccc(C(=O)O)cc1; CC(=O)c1ccc(C(=O)O)cc1; O=C(O)c1ccc(COc2ccccc2)cc1; CC(=O)c1ccc(Oc2ccccc2)cc1; O=C(O)c1ccc(C(=O)O)cc1; COC(=O)c1ccc(C(C)=O)cc1; O=C(O)c1ccc(C#Cc2ccccc2)cc1; O=C(O)c1ccc(C(=O)Nc2cccc(O)c2)cc1; O=C(O)c1ccc(COc2ccccc2CO)cc1; CC(=O)Oc1ccc(C#Cc2ccccc2)cc1; O=C(O)c1ccc(C(=O)COc2ccccc2)cc1; O=C(O)c1ccc(COc2ccccc2O)cc1; CC(O)c1ccc(C(=O)Oc2ccccc2)cc1; CC(C)(Oc1ccccc1)c1ccc(C(=O)O)cc1; CC(=O)c1ccc(C(=O)Nc2cccc(Cl)c2)cc1; Cc1cccc(O)c1OCc1ccc(C(=O)O)cc1",
+    "response": "```json\n{\n  \"molecules\": [\n    {\n      \"smiles\": \"O=C(O)c1ccc(C(=O)Oc2cccc(Cl)c2)cc1\",\n      \"formula\": \"C15H13ClO5\"\n    },\n    {\n      \"smiles\": \"CC(=O)Oc1ccc(C(=O)Nc2cccc(S)c2)cc1\",\n      \"formula\": \"C16H17NO5S\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(COc2c(F)cccc2F)cc1\",\n      \"formula\": \"C14H11FO4\"\n    },\n    {\n      \"smiles\": \"CC(=O)c1ccc(C(=O)Oc2c(C)cccc2)cc1\",\n      \"formula\": \"C17H20O4\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(C#Cc2c(O)cccc2)cc1\",\n      \"formula\": \"C15H12O4\"\n    },\n    {\n      \"smiles\": \"CC(O)c1ccc(C(=O)Oc2c(Cl)cccc2Cl)cc1\",\n      \"formula\": \"C16H16Cl2O4\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(C(=O)Nc2c(Br)cccc2Br)cc1\",\n      \"formula\": \"C15H12Br2NO4\"\n    },\n    {\n      \"smiles\": \"CC(=O)Oc1ccc(C(=O)COc2c(Me)cccc2)cc1\",\n      \"formula\": \"C18H22O5\"\n    },\n    {\n      \"smiles\": \"O=C(O)c1ccc(COc2c(NH2)cccc2)cc1\",\n      \"formula\": \"C14H14N2O4\"\n    },\n    {\n      \"smiles\": \"CC(C)(Oc1c(F)cccc1F)c1ccc(C(=O)O)cc1\",\n      \"formula\": \"C17H19FO3\"\n    }\n  ]\n}\n```",
+    "records": [
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C(=O)Oc2cccc(Cl)c2)cc1",
+          "formula": "C15H13ClO5"
+        },
+        "smiles": "O=C(O)c1ccc(C(=O)Oc2cccc(Cl)c2)cc1",
+        "graph": "O=C(O)c1ccc(C(=O)Oc2cccc(Cl)c2)cc1",
+        "formula": "C14H9ClO4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)Oc1ccc(C(=O)Nc2cccc(S)c2)cc1",
+          "formula": "C16H17NO5S"
+        },
+        "smiles": "CC(=O)Oc1ccc(C(=O)Nc2cccc(S)c2)cc1",
+        "graph": "CC(=O)Oc1ccc(C(=O)Nc2cccc(S)c2)cc1",
+        "formula": "C15H13NO3S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(COc2c(F)cccc2F)cc1",
+          "formula": "C14H11FO4"
+        },
+        "smiles": "O=C(O)c1ccc(COc2c(F)cccc2F)cc1",
+        "graph": "O=C(O)c1ccc(COc2c(F)cccc2F)cc1",
+        "formula": "C14H10F2O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)c1ccc(C(=O)Oc2c(C)cccc2)cc1",
+          "formula": "C17H20O4"
+        },
+        "smiles": "CC(=O)c1ccc(C(=O)Oc2ccccc2C)cc1",
+        "graph": "CC(=O)c1ccc(C(=O)Oc2ccccc2C)cc1",
+        "formula": "C16H14O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C#Cc2c(O)cccc2)cc1",
+          "formula": "C15H12O4"
+        },
+        "smiles": "O=C(O)c1ccc(C#Cc2ccccc2O)cc1",
+        "graph": "O=C(O)c1ccc(C#Cc2ccccc2O)cc1",
+        "formula": "C15H10O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(O)c1ccc(C(=O)Oc2c(Cl)cccc2Cl)cc1",
+          "formula": "C16H16Cl2O4"
+        },
+        "smiles": "CC(O)c1ccc(C(=O)Oc2c(Cl)cccc2Cl)cc1",
+        "graph": "CC(O)c1ccc(C(=O)Oc2c(Cl)cccc2Cl)cc1",
+        "formula": "C15H12Cl2O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(C(=O)Nc2c(Br)cccc2Br)cc1",
+          "formula": "C15H12Br2NO4"
+        },
+        "smiles": "O=C(O)c1ccc(C(=O)Nc2c(Br)cccc2Br)cc1",
+        "graph": "O=C(O)c1ccc(C(=O)Nc2c(Br)cccc2Br)cc1",
+        "formula": "C14H9Br2NO3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(=O)Oc1ccc(C(=O)COc2c(Me)cccc2)cc1",
+          "formula": "C18H22O5"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "O=C(O)c1ccc(COc2c(NH2)cccc2)cc1",
+          "formula": "C14H14N2O4"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(C)(Oc1c(F)cccc1F)c1ccc(C(=O)O)cc1",
+          "formula": "C17H19FO3"
+        },
+        "smiles": "CC(C)(Oc1c(F)cccc1F)c1ccc(C(=O)O)cc1",
+        "graph": "CC(C)(Oc1c(F)cccc1F)c1ccc(C(=O)O)cc1",
+        "formula": "C16H14F2O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "foamers",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.",
+    "response": "{\"molecules\":[{\"smiles\":\"CCCCCCCCOCC(=O)N\",\"formula\":\"C9H19NO2\"},{\"smiles\":\"CCCCCCCCOCCO\",\"formula\":\"C10H22O2\"},{\"smiles\":\"CCCCCCCCOCC(=O)O\",\"formula\":\"C9H18O3\"},{\"smiles\":\"CCCCCCCCCO\",\"formula\":\"C9H20O\"},{\"smiles\":\"CCCCCCCCOC(=O)N\",\"formula\":\"C9H18NO2\"},{\"smiles\":\"CCCCCCCCOCCN\",\"formula\":\"C10H23NO\"},{\"smiles\":\"CCCCCCCCOCC(O)C\",\"formula\":\"C10H22O2\"},{\"smiles\":\"CCCCCCCCOCCSC\",\"formula\":\"C10H22OS\"},{\"molecules\":[{\"smiles\":\"CCCCCCCCOCC(=O)N\",\"formula\":\"C9H19NO2\"},{\"smiles\":\"CCCCCCCCOCCO\",\"formula\":\"C10H22O2\"},{\"smiles\":\"CCCCCCCCOCC(=O)O\",\"formula\":\"C9H18O3\"},{\"smiles\":\"CCCCCCCCCO\",\"formula\":\"C9H20O\"},{\"smiles\":\"CCCCCCCCOC(=O)N\",\"formula\":\"C9H18NO2\"},{\"smiles\":\"CCCCCCCCOCCN\",\"formula\":\"C10H23NO\"},{\"smiles\":\"CCCCCCCCOCC(O)C\",\"formula\":\"C10H22O2\"},{\"smiles\":\"CCCCCCCCOCCSC\",\"formula\":\"C10H22OS\"},{\"smiles\":\"CCCCCCCCOCC(O)CC\",\"formula\":\"C11H24O2\"},{\"smiles\":\"CCCCCCCCOCCCO\",\"formula\":\"C11H24O2\"}]}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)N",
+          "formula": "C9H19NO2"
+        },
+        "smiles": "CCCCCCCCOCC(N)=O",
+        "graph": "CCCCCCCCOCC(N)=O",
+        "formula": "C10H21NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCO",
+          "formula": "C10H22O2"
+        },
+        "smiles": "CCCCCCCCOCCO",
+        "graph": "CCCCCCCCOCCO",
+        "formula": "C10H22O2",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)O",
+          "formula": "C9H18O3"
+        },
+        "smiles": "CCCCCCCCOCC(=O)O",
+        "graph": "CCCCCCCCOCC(=O)O",
+        "formula": "C10H20O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCO",
+          "formula": "C9H20O"
+        },
+        "smiles": "CCCCCCCCCO",
+        "graph": "CCCCCCCCCO",
+        "formula": "C9H20O",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)N",
+          "formula": "C9H18NO2"
+        },
+        "smiles": "CCCCCCCCOC(N)=O",
+        "graph": "CCCCCCCCOC(N)=O",
+        "formula": "C9H19NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCN",
+          "formula": "C10H23NO"
+        },
+        "smiles": "CCCCCCCCOCCN",
+        "graph": "CCCCCCCCOCCN",
+        "formula": "C10H23NO",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(O)C",
+          "formula": "C10H22O2"
+        },
+        "smiles": "CCCCCCCCOCC(C)O",
+        "graph": "CCCCCCCCOCC(C)O",
+        "formula": "C11H24O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCSC",
+          "formula": "C10H22OS"
+        },
+        "smiles": "CCCCCCCCOCCSC",
+        "graph": "CCCCCCCCOCCSC",
+        "formula": "C11H24OS",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "molecules": [
+            {
+              "smiles": "CCCCCCCCOCC(=O)N",
+              "formula": "C9H19NO2"
+            },
+            {
+              "smiles": "CCCCCCCCOCCO",
+              "formula": "C10H22O2"
+            },
+            {
+              "smiles": "CCCCCCCCOCC(=O)O",
+              "formula": "C9H18O3"
+            },
+            {
+              "smiles": "CCCCCCCCCO",
+              "formula": "C9H20O"
+            },
+            {
+              "smiles": "CCCCCCCCOC(=O)N",
+              "formula": "C9H18NO2"
+            },
+            {
+              "smiles": "CCCCCCCCOCCN",
+              "formula": "C10H23NO"
+            },
+            {
+              "smiles": "CCCCCCCCOCC(O)C",
+              "formula": "C10H22O2"
+            },
+            {
+              "smiles": "CCCCCCCCOCCSC",
+              "formula": "C10H22OS"
+            },
+            {
+              "smiles": "CCCCCCCCOCC(O)CC",
+              "formula": "C11H24O2"
+            },
+            {
+              "smiles": "CCCCCCCCOCCCO",
+              "formula": "C11H24O2"
+            }
+          ]
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "foamers",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOCC(N)=O; CCCCCCCCOCCO; CCCCCCCCOCC(=O)O; CCCCCCCCCO; CCCCCCCCOC(N)=O; CCCCCCCCOCCN; CCCCCCCCOCC(C)O; CCCCCCCCOCCSC",
+    "response": "{\"molecules\":[{\"smiles\":\"CCCCCCCCOCCOCCO\",\"formula\":\"C10H22O3\"},{\"smiles\":\"CCCCCCCCOCC(=O)N\",\"formula\":\"C9H19NO2\"},{\"smiles\":\"CCCCCCCCOCCS\",\"formula\":\"C9H20OS\"},{\"smiles\":\"CCCCCCCCOCC(=O)NCC\",\"formula\":\"C11H24N2O2\"},{\"smiles\":\"CCCCCCCCOCCNCC\",\"formula\":\"C11H26N2O\"},{\"smiles\":\"CCCCCCCCOCC(O)C\",\"formula\":\"C10H22O2\"},{\"smiles\":\"CCCCCCCCOCC(=O)OC\",\"formula\":\"C10H20O4\"},{\"smiles\":\"CCCCCCCCOCCF\",\"formula\":\"C9H19FO\"},{\"smiles\":\"CCCCCCCCOCCBr\",\"formula\":\"C9H19BrO\"},{\"smiles\":\"CCCCCCCCOCCN(C)C\",\"formula\":\"C11H26NO\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCOCCO",
+          "formula": "C10H22O3"
+        },
+        "smiles": "CCCCCCCCOCCOCCO",
+        "graph": "CCCCCCCCOCCOCCO",
+        "formula": "C12H26O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)N",
+          "formula": "C9H19NO2"
+        },
+        "smiles": "CCCCCCCCOCC(N)=O",
+        "graph": "CCCCCCCCOCC(N)=O",
+        "formula": "C10H21NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCS",
+          "formula": "C9H20OS"
+        },
+        "smiles": "CCCCCCCCOCCS",
+        "graph": "CCCCCCCCOCCS",
+        "formula": "C10H22OS",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)NCC",
+          "formula": "C11H24N2O2"
+        },
+        "smiles": "CCCCCCCCOCC(=O)NCC",
+        "graph": "CCCCCCCCOCC(=O)NCC",
+        "formula": "C12H25NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCNCC",
+          "formula": "C11H26N2O"
+        },
+        "smiles": "CCCCCCCCOCCNCC",
+        "graph": "CCCCCCCCOCCNCC",
+        "formula": "C12H27NO",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(O)C",
+          "formula": "C10H22O2"
+        },
+        "smiles": "CCCCCCCCOCC(C)O",
+        "graph": "CCCCCCCCOCC(C)O",
+        "formula": "C11H24O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)OC",
+          "formula": "C10H20O4"
+        },
+        "smiles": "CCCCCCCCOCC(=O)OC",
+        "graph": "CCCCCCCCOCC(=O)OC",
+        "formula": "C11H22O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCF",
+          "formula": "C9H19FO"
+        },
+        "smiles": "CCCCCCCCOCCF",
+        "graph": "CCCCCCCCOCCF",
+        "formula": "C10H21FO",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCBr",
+          "formula": "C9H19BrO"
+        },
+        "smiles": "CCCCCCCCOCCBr",
+        "graph": "CCCCCCCCOCCBr",
+        "formula": "C10H21BrO",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCN(C)C",
+          "formula": "C11H26NO"
+        },
+        "smiles": "CCCCCCCCOCCN(C)C",
+        "graph": "CCCCCCCCOCCN(C)C",
+        "formula": "C12H27NO",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "foamers",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOCC(N)=O; CCCCCCCCOCCO; CCCCCCCCOCC(=O)O; CCCCCCCCCO; CCCCCCCCOC(N)=O; CCCCCCCCOCCN; CCCCCCCCOCC(C)O; CCCCCCCCOCCSC; CCCCCCCCOCCOCCO; CCCCCCCCOCCS; CCCCCCCCOCC(=O)NCC; CCCCCCCCOCCNCC; CCCCCCCCOCC(=O)OC; CCCCCCCCOCCF; CCCCCCCCOCCBr; CCCCCCCCOCCN(C)C",
+    "response": "{\"molecules\":[{\"smiles\":\"CCCCCCCCOCC(=O)N\",\"formula\":\"C9H19NO2\"},{\"smiles\":\"CCCCCCCCOCCOCC\",\"formula\":\"C10H22O3\"},{\"smiles\":\"CCCCCCCCOCC(=O)OCC\",\"formula\":\"C11H22O4\"},{\"smiles\":\"CCCCCCCCOCCS\",\"formula\":\"C9H20OS\"},{\"smiles\":\"CCCCCCCCOC(C)O\",\"formula\":\"C9H20O2\"},{\"smiles\":\"CCCCCCCCOCCCl\",\"formula\":\"C9H19ClO\"},{\"smiles\":\"CCCCCCCCOCC(F)F\",\"formula\":\"C9H18F2O\"},{\"smiles\":\"CCCCCCCCOCCN(C)C\",\"formula\":\"C11H26N2O\"},{\"smiles\":\"CCCCCCCCOCC(=O)NCC\",\"formula\":\"C11H24N2O2\"},{\"smiles\":\"CCCCCCCCOCCC(O)C\",\"formula\":\"C10H22O3\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)N",
+          "formula": "C9H19NO2"
+        },
+        "smiles": "CCCCCCCCOCC(N)=O",
+        "graph": "CCCCCCCCOCC(N)=O",
+        "formula": "C10H21NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCOCC",
+          "formula": "C10H22O3"
+        },
+        "smiles": "CCCCCCCCOCCOCC",
+        "graph": "CCCCCCCCOCCOCC",
+        "formula": "C12H26O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)OCC",
+          "formula": "C11H22O4"
+        },
+        "smiles": "CCCCCCCCOCC(=O)OCC",
+        "graph": "CCCCCCCCOCC(=O)OCC",
+        "formula": "C12H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCS",
+          "formula": "C9H20OS"
+        },
+        "smiles": "CCCCCCCCOCCS",
+        "graph": "CCCCCCCCOCCS",
+        "formula": "C10H22OS",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(C)O",
+          "formula": "C9H20O2"
+        },
+        "smiles": "CCCCCCCCOC(C)O",
+        "graph": "CCCCCCCCOC(C)O",
+        "formula": "C10H22O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCCl",
+          "formula": "C9H19ClO"
+        },
+        "smiles": "CCCCCCCCOCCCl",
+        "graph": "CCCCCCCCOCCCl",
+        "formula": "C10H21ClO",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(F)F",
+          "formula": "C9H18F2O"
+        },
+        "smiles": "CCCCCCCCOCC(F)F",
+        "graph": "CCCCCCCCOCC(F)F",
+        "formula": "C10H20F2O",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCN(C)C",
+          "formula": "C11H26N2O"
+        },
+        "smiles": "CCCCCCCCOCCN(C)C",
+        "graph": "CCCCCCCCOCCN(C)C",
+        "formula": "C12H27NO",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)NCC",
+          "formula": "C11H24N2O2"
+        },
+        "smiles": "CCCCCCCCOCC(=O)NCC",
+        "graph": "CCCCCCCCOCC(=O)NCC",
+        "formula": "C12H25NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCC(O)C",
+          "formula": "C10H22O3"
+        },
+        "smiles": "CCCCCCCCOCCC(C)O",
+        "graph": "CCCCCCCCOCCC(C)O",
+        "formula": "C12H26O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "foamers",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(O)(C)C\",\n      \"formula\": \"C14H30O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOCC(C)(C)CO\",\n      \"formula\": \"C15H32O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CCC(C)(C)O\",\n      \"formula\": \"C16H34O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(C)(C)O\",\n      \"formula\": \"C17H36O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(C)(C)C(C)(C)O\",\n      \"formula\": \"C18H38O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(C)(C)CO\",\n      \"formula\": \"C19H40O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)CO\",\n      \"formula\": \"C19H40O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)CCO\",\n      \"formula\": \"C20H42O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O\",\n      \"formula\": \"C21H44O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)C(CC)O\",\n      \"formula\": \"C22H46O3\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(O)(C)C",
+          "formula": "C14H30O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)CC(C)(C)O",
+        "formula": "C13H26O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(C)(C)CO",
+          "formula": "C15H32O3"
+        },
+        "smiles": "CCCCCCCCOCC(C)(C)CO",
+        "graph": "CCCCCCCCOCC(C)(C)CO",
+        "formula": "C13H28O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CCC(C)(C)O",
+          "formula": "C16H34O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CCC(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)CCC(C)(C)O",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(C)(C)O",
+          "formula": "C17H36O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(C)(C)O",
+        "formula": "C15H30O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(C)(C)C(C)(C)O",
+          "formula": "C18H38O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(C)C(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)C(C)(C)C(C)(C)O",
+        "formula": "C15H30O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+          "formula": "C19H40O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+        "formula": "C16H32O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)CO",
+          "formula": "C19H40O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)CO",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)CO",
+        "formula": "C16H32O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)CCO",
+          "formula": "C20H42O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)CCO",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)CCO",
+        "formula": "C17H34O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+          "formula": "C21H44O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(CC)O",
+          "formula": "C22H46O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "foamers",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOC(=O)CC(C)(C)O; CCCCCCCCOCC(C)(C)CO; CCCCCCCCOC(=O)CCC(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(C)(C)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCOC(=O)C(CC)C(CC)CCO; CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CCCCCCCCCCOC(C)(C)CO\",\n      \"formula\": \"C15H34O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)CCC(O)CC\",\n      \"formula\": \"C16H34O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(CC)(CC)O\",\n      \"formula\": \"C16H34O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(C)(C)C(O)CC\",\n      \"formula\": \"C16H34O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO\",\n      \"formula\": \"C17H36O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(CC)C(CC)CO\",\n      \"formula\": \"C18H38O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O\",\n      \"formula\": \"C20H42O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC\",\n      \"formula\": \"C20H42O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCCCOC(=O)C(CC)(CC)CCO\",\n      \"formula\": \"C19H40O4\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(C)(C)CO",
+          "formula": "C15H34O3"
+        },
+        "smiles": "CCCCCCCCCCOC(C)(C)CO",
+        "graph": "CCCCCCCCCCOC(C)(C)CO",
+        "formula": "C14H30O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)CCC(O)CC",
+          "formula": "C16H34O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)CCC(O)CC",
+        "graph": "CCCCCCCCCCOC(=O)CCC(O)CC",
+        "formula": "C16H32O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(CC)(CC)O",
+          "formula": "C16H34O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(O)(CC)CC",
+        "graph": "CCCCCCCCCCOC(=O)C(O)(CC)CC",
+        "formula": "C16H32O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(C)(C)C(O)CC",
+          "formula": "C16H34O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(C)(C)C(O)CC",
+        "graph": "CCCCCCCCCCOC(=O)C(C)(C)C(O)CC",
+        "formula": "C17H34O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+          "formula": "C17H36O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+        "graph": "CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(CC)C(CC)CO",
+          "formula": "C18H38O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(CC)C(CC)CO",
+        "graph": "CCCCCCCCCCOC(=O)C(CC)C(CC)CO",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+          "formula": "C20H42O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+        "graph": "CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+        "formula": "C20H40O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+          "formula": "C20H42O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+        "graph": "CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+        "formula": "C20H40O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCCOC(=O)C(CC)(CC)CCO",
+          "formula": "C19H40O4"
+        },
+        "smiles": "CCCCCCCCCCOC(=O)C(CC)(CC)CCO",
+        "graph": "CCCCCCCCCCOC(=O)C(CC)(CC)CCO",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "foamers",
+    "stage": "main",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOC(=O)CC(C)(C)O; CCCCCCCCOCC(C)(C)CO; CCCCCCCCOC(=O)CCC(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(C)(C)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCOC(=O)C(CC)C(CC)CCO; CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(C)(C)CO; CCCCCCCCCCOC(=O)CCC(O)CC; CCCCCCCCCCOC(=O)C(O)(CC)CC; CCCCCCCCCCOC(=O)C(C)(C)C(O)CC; CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(=O)C(CC)(CC)CCO",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(C)(C)O\",\n      \"formula\": \"C13H26O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(O)C\",\n      \"formula\": \"C13H26O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)(O)C\",\n      \"formula\": \"C14H28O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(C)(C)O\",\n      \"formula\": \"C14H28O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(C)(C)CCO\",\n      \"formula\": \"C15H30O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(C)(C)CO\",\n      \"formula\": \"C15H30O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)(C)CO\",\n      \"formula\": \"C16H32O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(CC)(C)O\",\n      \"formula\": \"C16H32O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(C)(C)CC(C)O\",\n      \"formula\": \"C17H34O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(C)(C)CCO\",\n      \"formula\": \"C17H34O3\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(C)(C)O",
+          "formula": "C13H26O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)C(C)(C)O",
+        "formula": "C12H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(O)C",
+          "formula": "C13H26O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(C)O",
+        "graph": "CCCCCCCCOC(=O)CC(C)O",
+        "formula": "C12H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)(O)C",
+          "formula": "C14H28O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(O)CC",
+        "graph": "CCCCCCCCOC(=O)C(C)(O)CC",
+        "formula": "C13H26O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(C)(C)O",
+          "formula": "C14H28O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)CC(C)(C)O",
+        "formula": "C13H26O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(C)(C)CCO",
+          "formula": "C15H30O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(C)CCO",
+        "graph": "CCCCCCCCOC(=O)C(C)(C)CCO",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(C)(C)CO",
+          "formula": "C15H30O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(C)(C)CO",
+        "graph": "CCCCCCCCOC(=O)CC(C)(C)CO",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)(C)CO",
+          "formula": "C16H32O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(CC)CO",
+        "graph": "CCCCCCCCOC(=O)C(C)(CC)CO",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(CC)(C)O",
+          "formula": "C16H32O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(C)(O)CC",
+        "graph": "CCCCCCCCOC(=O)CC(C)(O)CC",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(C)(C)CC(C)O",
+          "formula": "C17H34O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(C)CC(C)O",
+        "graph": "CCCCCCCCOC(=O)C(C)(C)CC(C)O",
+        "formula": "C15H30O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(C)(C)CCO",
+          "formula": "C17H34O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(C)(C)CCO",
+        "graph": "CCCCCCCCOC(=O)CC(C)(C)CCO",
+        "formula": "C15H30O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nPrevious rejection reasons: {'wrong_class': 50, 'invalid_SMILES': 2}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\"molecules\":[{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H18N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C11H16N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC=CC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H16N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)F)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C11H15FN2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCC(=O)N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H17N3O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)(C)O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H20N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCOC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C11H17N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C11H19N3O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C=O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H17N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)Cl)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C11H16ClN2O4S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H18N2O4S"
+        },
+        "smiles": "CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C11H16N2O5S"
+        },
+        "smiles": "CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC=CC)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H16N2O4S"
+        },
+        "smiles": "CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC=CCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)F)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C11H15FN2O4S"
+        },
+        "smiles": "CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(F)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H17FN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCC(=O)N)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H17N3O5S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCC(N)=O)C(=O)N2C1C(=O)O",
+        "formula": "C12H17N3O5S",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)(C)O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H20N2O5S"
+        },
+        "smiles": "CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)(O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCOC)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C11H17N2O5S"
+        },
+        "smiles": "COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "COCCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)N)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C11H19N3O4S"
+        },
+        "smiles": "CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(N)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H19N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C=O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H17N2O5S"
+        },
+        "smiles": "CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C=O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)Cl)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C11H16ClN2O4S"
+        },
+        "smiles": "CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(Cl)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H17ClN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\nPrevious rejection reasons: {'wrong_class': 50, 'invalid_SMILES': 2}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C16H17NO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(Cl)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C17H16ClNO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2c(F)cccc2F)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C18H16F2NO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(C#N)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C17H15N2O4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(C(O)=O)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C18H17NO6S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(C(N)=O)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C18H17N2O5S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(S(=O)(=O)c2)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C18H17NO6S2\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(Br)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C17H16BrNO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(I)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C17H16INO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(O)c2)c(=O)n2[C@H]1c(=O)o\",\n      \"formula\": \"C18H19NO5S\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C16H17NO4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(Cl)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C17H16ClNO4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2c(F)cccc2F)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C18H16F2NO4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(C#N)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C17H15N2O4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(C(O)=O)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C18H17NO6S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(C(N)=O)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C18H17N2O5S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(S(=O)(=O)c2)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C18H17NO6S2"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(Br)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C17H16BrNO4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(I)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C17H16INO4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc2cccc(O)c2)c(=O)n2[C@H]1c(=O)o",
+          "formula": "C18H19NO5S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\nPrevious rejection reasons: {'wrong_class': 50, 'invalid_SMILES': 12}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\"molecules\":[{\"smiles\":\"CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C8H10N2O4S\"},{\"smiles\":\"CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C9H12N2O4S\"},{\"smiles\":\"CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C10H14N2O4S\"},{\"smiles\":\"CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C11H16N2O4S\"},{\"smiles\":\"CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C11H16N2O4S\"},{\"smiles\":\"CC(C)COC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C11H15N2O5S\"},{\"smiles\":\"CC(C)CCO(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C11H15N2O5S\"},{\"smiles\":\"CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C11H14N2O4S\"},{\"smiles\":\"CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C11H12N2O4S\"},{\"smiles\":\"CC(C)C1=CC=CC=C1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C15H16N2O4S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C8H10N2O4S"
+        },
+        "smiles": "CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C10H14N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C9H12N2O4S"
+        },
+        "smiles": "CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C11H16N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C10H14N2O4S"
+        },
+        "smiles": "CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C11H16N2O4S"
+        },
+        "smiles": "CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C11H16N2O4S"
+        },
+        "smiles": "CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)(C)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC(C)COC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C11H15N2O5S"
+        },
+        "smiles": "CC(C)COC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)COC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(C)CCO(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C11H15N2O5S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C11H14N2O4S"
+        },
+        "smiles": "CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)C=CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C14H20N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C11H12N2O4S"
+        },
+        "smiles": "CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)C#CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C14H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC(C)C1=CC=CC=C1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+          "formula": "C15H16N2O4S"
+        },
+        "smiles": "CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)c1ccccc1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C18H22N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\nPrevious rejection reasons: {'wrong_class': 51, 'invalid_SMILES': 13, 'pubchem_known': 2, 'duplicate': 1}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C18H20N2O4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C15H18N2O6S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cn2c3ccccc3[nH]1)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C20H21N3O3S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)c2cccc(F)c2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C17H18F N2O4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C14H20N4O5S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)CSc2ccccc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C20H22N2O4S2\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C(=C)c2ccccc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C21H21N2O4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)Nc1ccccc1)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C20H22N4O5S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)(C)C)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C20H29NO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C16H22N2O6S\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C18H20N2O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C15H18N2O6S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CC(=O)O)C(=O)N2C1C(=O)O",
+        "formula": "C11H14N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cn2c3ccccc3[nH]1)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C20H21N3O3S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)c2cccc(F)c2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C17H18F N2O4S"
+        },
+        "smiles": "CC1(C)S[C@H]2C3=CC=CC(F)=CN(C(=O)[C@H]2NC3=O)[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C3=CC=CC(F)=CN(C(=O)C2NC3=O)C1C(=O)O",
+        "formula": "C15H15FN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C14H20N4O5S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CC(N)=O)C(=O)N2C1C(=O)O",
+        "formula": "C11H15N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CSc2ccccc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C20H22N2O4S2"
+        },
+        "smiles": "CC1(C)S[C@H]2C3=CC=CC=CN(C(=O)[C@H]2NC(=O)CS3)[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C3=CC=CC=CN(C(=O)C2NC(=O)CS3)C1C(=O)O",
+        "formula": "C16H18N2O4S2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(=C)c2ccccc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C21H21N2O4S"
+        },
+        "smiles": "C=C1C(=O)N[C@@H]2C(=O)N3C=CC=CC=C1[C@@H]2SC(C)(C)[C@@H]3C(=O)O",
+        "graph": "C=C1C(=O)NC2C(=O)N3C=CC=CC=C1C2SC(C)(C)C3C(=O)O",
+        "formula": "C17H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)Nc1ccccc1)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C20H22N4O5S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@@H]3NC(=O)CC(=O)NC1=CC=CC=C[C@H](C(=O)O)N2C3=O",
+        "graph": "CC1(C)SC2C3NC(=O)CC(=O)NC1=CC=CC=CC(C(=O)O)N2C3=O",
+        "formula": "C17H19N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)(C)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C20H29NO4S"
+        },
+        "smiles": "CC(C)(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)(C)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C14H22N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C16H22N2O6S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CC(O)CO)C(=O)N2C1C(=O)O",
+        "formula": "C12H18N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O\nPrevious rejection reasons: {'wrong_class': 55, 'invalid_SMILES': 14, 'pubchem_known': 3, 'duplicate': 1}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\"molecules\":[{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H19N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H17N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H17N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)F)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H16FN2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)COC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C11H15N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC=CC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C14H17N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H19N3O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C=O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H17N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C1CCCCC1)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C15H21N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C#N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H16N3O4S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H19N2O4S"
+        },
+        "smiles": "CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H17N2O5S"
+        },
+        "smiles": "CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCC)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H17N2O4S"
+        },
+        "smiles": "CCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CCCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)F)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H16FN2O4S"
+        },
+        "smiles": "CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(F)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H17FN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)COC)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C11H15N2O5S"
+        },
+        "smiles": "COCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "COCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C11H16N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC=CC)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C14H17N2O4S"
+        },
+        "smiles": "CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC=CCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H18N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)N)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H19N3O4S"
+        },
+        "smiles": "CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(N)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H19N3O4S",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C=O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H17N2O5S"
+        },
+        "smiles": "CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C=O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C1CCCCC1)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C15H21N2O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@@H]3NC(=O)C1CCCCC[C@H](C(=O)O)N2C3=O",
+        "graph": "CC1(C)SC2C3NC(=O)C1CCCCCC(C(=O)O)N2C3=O",
+        "formula": "C15H22N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C#N)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H16N3O4S"
+        },
+        "smiles": "CC(C#N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C#N)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H17N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O; CCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C#N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\nPrevious rejection reasons: {'wrong_class': 56, 'invalid_SMILES': 14, 'pubchem_known': 4, 'duplicate': 7}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\n  \"molecules\": [\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)Cn3cnc[nH]3)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C14H18N4O3S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)c2ccc(Cl)cc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C15H17ClN2O3S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C)N=C=O)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C13H19N3O4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](C)Oc2ccccc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C20H23NO5S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C[C@H](C)N=[N+]=[N-])C(=O)N2[C@H]1C(=O)O.[Na]\",\n      \"formula\": \"C14H21N3NaO4S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C(=C)C#N)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C12H16N2O3S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C(=O)O)Cc2ccccc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C18H21NO6S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](C)NC(=O)c2cccc(F)c2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C20H23FN2O5S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](CO)Cc2ccccc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C18H23NO5S\"\n    },\n    {\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C)SC(=O)c2ccccc2)C(=O)N2[C@H]1C(=O)O\",\n      \"formula\": \"C19H23NO5S2\"\n    }\n  ]\n}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cn3cnc[nH]3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C14H18N4O3S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)c2ccc(Cl)cc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C15H17ClN2O3S"
+        },
+        "smiles": "CC1(C)S[C@H]2C3=CC=C(Cl)C=CN(C(=O)[C@H]2NC3=O)[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C3=CC=C(Cl)C=CN(C(=O)C2NC3=O)C1C(=O)O",
+        "formula": "C15H15ClN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C)N=C=O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H19N3O4S"
+        },
+        "smiles": "C[C@H](N=C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(N=C=O)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H15N3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](C)Oc2ccccc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C20H23NO5S"
+        },
+        "smiles": "C[C@H]1OC2=CC=CC=CN3C(=O)[C@@H](NC1=O)[C@H]2SC(C)(C)[C@@H]3C(=O)O",
+        "graph": "CC1OC2=CC=CC=CN3C(=O)C(NC1=O)C2SC(C)(C)C3C(=O)O",
+        "formula": "C17H20N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C[C@H](C)N=[N+]=[N-])C(=O)N2[C@H]1C(=O)O.[Na]",
+          "formula": "C14H21N3NaO4S"
+        },
+        "smiles": "C[C@@H](CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O)N=[N+]=[N-].[Na]",
+        "graph": "CC(CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)N=[N+]=[N-].[Na]",
+        "formula": "C12H17N5NaO4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "multiple_components"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(=C)C#N)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H16N2O3S"
+        },
+        "smiles": "C=C(C#N)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "C=C(C#N)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H13N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C(=O)O)Cc2ccccc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C18H21NO6S"
+        },
+        "smiles": "CC1(C)S[C@H]2C3=CC=CC=CN(C(=O)[C@H]2NC(=O)[C@H](C(=O)O)C3)[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C3=CC=CC=CN(C(=O)C2NC(=O)C(C(=O)O)C3)C1C(=O)O",
+        "formula": "C18H20N2O6S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](C)NC(=O)c2cccc(F)c2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C20H23FN2O5S"
+        },
+        "smiles": "C[C@H]1NC(=O)C2=CC=CC(F)=CN3C(=O)[C@@H](NC1=O)[C@H]2SC(C)(C)[C@@H]3C(=O)O",
+        "graph": "CC1NC(=O)C2=CC=CC(F)=CN3C(=O)C(NC1=O)C2SC(C)(C)C3C(=O)O",
+        "formula": "C18H20FN3O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](CO)Cc2ccccc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C18H23NO5S"
+        },
+        "smiles": "CC1(C)S[C@H]2C3=CC=CC=CN(C(=O)[C@H]2NC(=O)[C@H](CO)C3)[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C3=CC=CC=CN(C(=O)C2NC(=O)C(CO)C3)C1C(=O)O",
+        "formula": "C18H22N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C)SC(=O)c2ccccc2)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C19H23NO5S2"
+        },
+        "smiles": "C[C@@H]1SC(=O)C2=CC=CC=CN3C(=O)[C@@H](NC1=O)[C@H]2SC(C)(C)[C@@H]3C(=O)O",
+        "graph": "CC1SC(=O)C2=CC=CC=CN3C(=O)C(NC1=O)C2SC(C)(C)C3C(=O)O",
+        "formula": "C18H20N2O5S2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O; CCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C#N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; C[C@H](N=C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; C=C(C#N)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\nPrevious rejection reasons: {'wrong_class': 62, 'invalid_SMILES': 15, 'pubchem_known': 4, 'duplicate': 7, 'multiple_components': 1}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\"molecules\":[{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H18N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCC(C)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C14H20N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H16N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C=CC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H14N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C(C=O)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H14N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H18N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C=O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H16N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C#N)C)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H15N3O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)(C)O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H20N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCC=O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C12H14N2O5S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H18N2O4S"
+        },
+        "smiles": "CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCC(C)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C14H20N2O4S"
+        },
+        "smiles": "CC(C)CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)CCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C14H22N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H16N2O5S"
+        },
+        "smiles": "CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C=CC)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H14N2O4S"
+        },
+        "smiles": "CC=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC=CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H16N2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(C=O)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H14N2O5S"
+        },
+        "smiles": "CC(C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C=O)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H16N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H18N2O5S"
+        },
+        "smiles": "CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C12H18N2O5S",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)C=O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H16N2O5S"
+        },
+        "smiles": "CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C=O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C#N)C)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H15N3O4S"
+        },
+        "smiles": "CC(C#N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C#N)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H17N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC(C)(C)O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C13H20N2O5S"
+        },
+        "smiles": "CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+        "graph": "CC(C)(O)CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O",
+        "formula": "C13H20N2O5S",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCC=O)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C12H14N2O5S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCC=O)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCC=O)C(=O)N2C1C(=O)O",
+        "formula": "C12H16N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O; CCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C#N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; C[C@H](N=C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; C=C(C#N)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC=O)C(=O)N2[C@H]1C(=O)O\nPrevious rejection reasons: {'wrong_class': 62, 'invalid_SMILES': 15, 'pubchem_known': 4, 'duplicate': 13, 'multiple_components': 1}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "",
+    "records": []
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "spices",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical aromatic analogues of spice constituents (capsaicinoids, gingerols, cinnamaldehydes, eugenols or piperine analogues). Keep an aromatic ring and oxygen-containing groups.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: COc1ccc(CC(=O)O)cc1O; COc1cc(CC=C(C)C)ccc1O; COc1ccc(CC=O)cc1O; COc1ccc(CC(C)CO)cc1O; COc1ccc(CC(C)C=O)cc1O; COCC(C)Cc1ccc(OC)c(O)c1; COc1ccc(C=CC(=O)O)cc1O; COc1ccc(CC(C)CCO)cc1O; COc1ccc(CC=CCO)cc1O; COc1ccc(C=C(C)C=O)cc1O; COc1cc(CC(O)C=O)ccc1O; CCOC(=O)Cc1ccc(OC)c(O)c1; COc1cc(C=CC(=O)O)ccc1O; COc1ccc(CC(O)CO)cc1O; COc1ccc(CC=O)cc1OC; COc1ccc(CCNCC=O)cc1O; COc1cc(C(O)C=CC=O)ccc1O; COc1ccc(CC(N)=O)cc1O; COc1cc(CCOC=O)ccc1O; COc1ccc(CC=CC(C)O)cc1O; COc1cc(CCOCC=O)ccc1O; COc1ccc(CC(=O)NCCO)cc1O; COc1ccc(CC(C)O)cc1OC; COc1cc(CC=C(C)O)ccc1O; COc1ccc(CCOCCO)cc1O; COc1cc(C/C=C/CO)ccc1O; COC(=O)Cc1ccc(OC)c(O)c1; COCC(C)Cc1ccc(O)c(OC)c1; COc1ccc(CCOC(C)=O)cc1O; COc1ccc(CC=CCO)cc1OC; O=C(O)c1ccc(CO)cc1; COc1ccc(C(=O)O)cc1; CC(O)c1ccc(C(=O)O)cc1; CC(=O)Oc1ccc(C(=O)O)cc1; CC(=O)c1ccc(C(=O)O)cc1; O=C(O)c1ccc(COc2ccccc2)cc1; CC(=O)c1ccc(Oc2ccccc2)cc1; O=C(O)c1ccc(C(=O)O)cc1; COC(=O)c1ccc(C(C)=O)cc1; O=C(O)c1ccc(C#Cc2ccccc2)cc1; O=C(O)c1ccc(C(=O)Nc2cccc(O)c2)cc1; O=C(O)c1ccc(COc2ccccc2CO)cc1; CC(=O)Oc1ccc(C#Cc2ccccc2)cc1; O=C(O)c1ccc(C(=O)COc2ccccc2)cc1; O=C(O)c1ccc(COc2ccccc2O)cc1; CC(O)c1ccc(C(=O)Oc2ccccc2)cc1; CC(C)(Oc1ccccc1)c1ccc(C(=O)O)cc1; CC(=O)c1ccc(C(=O)Nc2cccc(Cl)c2)cc1; Cc1cccc(O)c1OCc1ccc(C(=O)O)cc1; O=C(O)c1ccc(C(=O)Oc2cccc(Cl)c2)cc1; CC(=O)Oc1ccc(C(=O)Nc2cccc(S)c2)cc1; O=C(O)c1ccc(COc2c(F)cccc2F)cc1; CC(=O)c1ccc(C(=O)Oc2ccccc2C)cc1; O=C(O)c1ccc(C#Cc2ccccc2O)cc1; CC(O)c1ccc(C(=O)Oc2c(Cl)cccc2Cl)cc1; O=C(O)c1ccc(C(=O)Nc2c(Br)cccc2Br)cc1; CC(C)(Oc1c(F)cccc1F)c1ccc(C(=O)O)cc1\nPrevious rejection reasons: {'pubchem_known': 34, 'duplicate': 1, 'invalid_SMILES': 2}. Correct these issues.\nUse different aromatic oxygen-containing scaffolds inspired by spice constituents, not only vanillin or eugenol. Vary the side chains and substitution patterns.",
+    "response": "{\"molecules\":[{\"smiles\":\"COc1cc(O)c(C=CC(O)C(C)C)cc1\",\"formula\":\"C12H16O3\"},{\"smiles\":\"COc1c(O)cc(CC=CO)cc1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1cc(O)cc(C(C)C=O)c1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1cc(O)cc(CC(O)C=O)c1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1cc(O)cc(CC=CCO)c1O\",\"formula\":\"C10H12O4\"},{\"smiles\":\"COc1cc(O)cc(CC=O)c1O\",\"formula\":\"C9H10O4\"},{\"smiles\":\"COc1cc(O)cc(C=CO)c1O\",\"formula\":\"C9H10O4\"},{\"smiles\":\"COc1cc(O)cc(CC(C)O)c1O\",\"formula\":\"C10H14O4\"},{\"smiles\":\"COc1cc(O)cc(CC(C)CO)c1O\",\"formula\":\"C11H16O4\"},{\"smiles\":\"COc1cc(O)cc(C=CCO)c1O\",\"formula\":\"C10H12O4\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "COc1cc(O)c(C=CC(O)C(C)C)cc1",
+          "formula": "C12H16O3"
+        },
+        "smiles": "COc1ccc(C=CC(O)C(C)C)c(O)c1",
+        "graph": "COc1ccc(C=CC(O)C(C)C)c(O)c1",
+        "formula": "C13H18O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1c(O)cc(CC=CO)cc1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1c(O)cc(CC=CO)cc1O",
+        "graph": "COc1c(O)cc(CC=CO)cc1O",
+        "formula": "C10H12O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(C(C)C=O)c1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1cc(O)cc(C(C)C=O)c1O",
+        "graph": "COc1cc(O)cc(C(C)C=O)c1O",
+        "formula": "C10H12O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(CC(O)C=O)c1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1cc(O)cc(CC(O)C=O)c1O",
+        "graph": "COc1cc(O)cc(CC(O)C=O)c1O",
+        "formula": "C10H12O5",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(CC=CCO)c1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1cc(O)cc(CC=CCO)c1O",
+        "graph": "COc1cc(O)cc(CC=CCO)c1O",
+        "formula": "C11H14O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(CC=O)c1O",
+          "formula": "C9H10O4"
+        },
+        "smiles": "COc1cc(O)cc(CC=O)c1O",
+        "graph": "COc1cc(O)cc(CC=O)c1O",
+        "formula": "C9H10O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(C=CO)c1O",
+          "formula": "C9H10O4"
+        },
+        "smiles": "COc1cc(O)cc(C=CO)c1O",
+        "graph": "COc1cc(O)cc(C=CO)c1O",
+        "formula": "C9H10O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(CC(C)O)c1O",
+          "formula": "C10H14O4"
+        },
+        "smiles": "COc1cc(O)cc(CC(C)O)c1O",
+        "graph": "COc1cc(O)cc(CC(C)O)c1O",
+        "formula": "C10H14O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": []
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(CC(C)CO)c1O",
+          "formula": "C11H16O4"
+        },
+        "smiles": "COc1cc(O)cc(CC(C)CO)c1O",
+        "graph": "COc1cc(O)cc(CC(C)CO)c1O",
+        "formula": "C11H16O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": []
+      },
+      {
+        "item": {
+          "smiles": "COc1cc(O)cc(C=CCO)c1O",
+          "formula": "C10H12O4"
+        },
+        "smiles": "COc1cc(O)cc(C=CCO)c1O",
+        "graph": "COc1cc(O)cc(C=CCO)c1O",
+        "formula": "C10H12O4",
+        "parses": true,
+        "formula_ok": true,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "foamers",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOCC(N)=O; CCCCCCCCOCCO; CCCCCCCCOCC(=O)O; CCCCCCCCOC(N)=O; CCCCCCCCOCC(C)O; CCCCCCCCOCCOCCO; CCCCCCCCOCC(=O)NCC; CCCCCCCCOCC(=O)OC; CCCCCCCCOCCOCC; CCCCCCCCOCC(=O)OCC; CCCCCCCCOC(C)O; CCCCCCCCOCCC(C)O; CCCCCCCCOC(=O)CC(C)(C)O; CCCCCCCCOCC(C)(C)CO; CCCCCCCCOC(=O)CCC(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(C)(C)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCOC(=O)C(CC)C(CC)CCO; CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(C)(C)CO; CCCCCCCCCCOC(=O)CCC(O)CC; CCCCCCCCCCOC(=O)C(O)(CC)CC; CCCCCCCCCCOC(=O)C(C)(C)C(O)CC; CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(=O)C(CC)(CC)CCO; CCCCCCCCOC(=O)C(C)(C)O; CCCCCCCCOC(=O)CC(C)O; CCCCCCCCOC(=O)C(C)(O)CC; CCCCCCCCOC(=O)C(C)(C)CCO; CCCCCCCCOC(=O)CC(C)(C)CO; CCCCCCCCOC(=O)C(C)(CC)CO; CCCCCCCCOC(=O)CC(C)(O)CC; CCCCCCCCOC(=O)C(C)(C)CC(C)O; CCCCCCCCOC(=O)CC(C)(C)CCO\nPrevious rejection reasons: {'pubchem_known': 17, 'wrong_class': 12, 'invalid_SMILES': 1, 'duplicate': 5}. Correct these issues.\nUse a continuous non-ring aliphatic chain of at least eight carbons attached to a polar oxygen-containing head group. Explore varied oxygen-containing head groups, not merely different chain lengths.",
+    "response": "{\"molecules\":[{\"smiles\":\"CCCCCCCCOCCOCCO\",\"formula\":\"C10H22O3\"},{\"smiles\":\"CCCCCCCCOC(=O)CO\",\"formula\":\"C9H16O4\"},{\"smiles\":\"CCCCCCCCOCC(=O)N\",\"formula\":\"C9H18NO2\"},{\"smiles\":\"CCCCCCCCOCCOCC(=O)N\",\"formula\":\"C11H22NO3\"},{\"smiles\":\"CCCCCCCCOCO\",\"formula\":\"C9H20O2\"},{\"smiles\":\"CCCCCCCCOC(O)C(O)C(O)C(O)CO\",\"formula\":\"C12H26O7\"},{\"smiles\":\"CCCCCCCCOCCS\",\"formula\":\"C9H20OS\"},{\"smiles\":\"CCCCCCCCOCC(=O)OC\",\"formula\":\"C10H18O4\"},{\"smiles\":\"CCCCCCCCOCC(=O)NCC\",\"formula\":\"C11H22NO3\"},{\"smiles\":\"CCCCCCCCOC(=O)CC(O)C(O)C\",\"formula\":\"C11H20O5\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCOCCO",
+          "formula": "C10H22O3"
+        },
+        "smiles": "CCCCCCCCOCCOCCO",
+        "graph": "CCCCCCCCOCCOCCO",
+        "formula": "C12H26O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CO",
+          "formula": "C9H16O4"
+        },
+        "smiles": "CCCCCCCCOC(=O)CO",
+        "graph": "CCCCCCCCOC(=O)CO",
+        "formula": "C10H20O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)N",
+          "formula": "C9H18NO2"
+        },
+        "smiles": "CCCCCCCCOCC(N)=O",
+        "graph": "CCCCCCCCOCC(N)=O",
+        "formula": "C10H21NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCOCC(=O)N",
+          "formula": "C11H22NO3"
+        },
+        "smiles": "CCCCCCCCOCCOCC(N)=O",
+        "graph": "CCCCCCCCOCCOCC(N)=O",
+        "formula": "C12H25NO3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCO",
+          "formula": "C9H20O2"
+        },
+        "smiles": "CCCCCCCCOCO",
+        "graph": "CCCCCCCCOCO",
+        "formula": "C9H20O2",
+        "parses": true,
+        "formula_ok": true,
+        "errors": [],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(O)C(O)C(O)C(O)CO",
+          "formula": "C12H26O7"
+        },
+        "smiles": "CCCCCCCCOC(O)C(O)C(O)C(O)CO",
+        "graph": "CCCCCCCCOC(O)C(O)C(O)C(O)CO",
+        "formula": "C13H28O6",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCCS",
+          "formula": "C9H20OS"
+        },
+        "smiles": "CCCCCCCCOCCS",
+        "graph": "CCCCCCCCOCCS",
+        "formula": "C10H22OS",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula",
+          "wrong_class"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)OC",
+          "formula": "C10H18O4"
+        },
+        "smiles": "CCCCCCCCOCC(=O)OC",
+        "graph": "CCCCCCCCOCC(=O)OC",
+        "formula": "C11H22O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOCC(=O)NCC",
+          "formula": "C11H22NO3"
+        },
+        "smiles": "CCCCCCCCOCC(=O)NCC",
+        "graph": "CCCCCCCCOCC(=O)NCC",
+        "formula": "C12H25NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(O)C(O)C",
+          "formula": "C11H20O5"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(O)C(C)O",
+        "graph": "CCCCCCCCOC(=O)CC(O)C(C)O",
+        "formula": "C13H26O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen/qwen3.5-9b",
+    "topic": "foamers",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOCC(N)=O; CCCCCCCCOCCO; CCCCCCCCOCC(=O)O; CCCCCCCCOC(N)=O; CCCCCCCCOCC(C)O; CCCCCCCCOCCOCCO; CCCCCCCCOCC(=O)NCC; CCCCCCCCOCC(=O)OC; CCCCCCCCOCCOCC; CCCCCCCCOCC(=O)OCC; CCCCCCCCOC(C)O; CCCCCCCCOCCC(C)O; CCCCCCCCOC(=O)CC(C)(C)O; CCCCCCCCOCC(C)(C)CO; CCCCCCCCOC(=O)CCC(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(C)(C)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCOC(=O)C(CC)C(CC)CCO; CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(C)(C)CO; CCCCCCCCCCOC(=O)CCC(O)CC; CCCCCCCCCCOC(=O)C(O)(CC)CC; CCCCCCCCCCOC(=O)C(C)(C)C(O)CC; CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(=O)C(CC)(CC)CCO; CCCCCCCCOC(=O)C(C)(C)O; CCCCCCCCOC(=O)CC(C)O; CCCCCCCCOC(=O)C(C)(O)CC; CCCCCCCCOC(=O)C(C)(C)CCO; CCCCCCCCOC(=O)CC(C)(C)CO; CCCCCCCCOC(=O)C(C)(CC)CO; CCCCCCCCOC(=O)CC(C)(O)CC; CCCCCCCCOC(=O)C(C)(C)CC(C)O; CCCCCCCCOC(=O)CC(C)(C)CCO; CCCCCCCCOC(=O)CO; CCCCCCCCOCCOCC(N)=O; CCCCCCCCOCO; CCCCCCCCOC(O)C(O)C(O)C(O)CO; CCCCCCCCOC(=O)CC(O)C(C)O\nPrevious rejection reasons: {'pubchem_known': 19, 'wrong_class': 13, 'invalid_SMILES': 1, 'duplicate': 9}. Correct these issues.\nUse a continuous non-ring aliphatic chain of at least eight carbons attached to a polar oxygen-containing head group. Explore varied oxygen-containing head groups, not merely different chain lengths.",
+    "response": "```json\n{\n  \"molecules\": [\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C1CC1\",\n      \"formula\": \"C14H28O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)(CC)O\",\n      \"formula\": \"C15H30O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(CO)CO\",\n      \"formula\": \"C12H26O4\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)CC(O)C(C)(C)C\",\n      \"formula\": \"C17H36O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)OCC\",\n      \"formula\": \"C15H30O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(C)(CC)CO\",\n      \"formula\": \"C15H30O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(C)(C)CO\",\n      \"formula\": \"C18H38O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)CO\",\n      \"formula\": \"C17H36O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O\",\n      \"formula\": \"C19H40O3\"\n    },\n    {\n      \"smiles\": \"CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC\",\n      \"formula\": \"C18H38O4\"\n    }\n  ]\n}\n```",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C1CC1",
+          "formula": "C14H28O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C1CC1",
+        "graph": "CCCCCCCCOC(=O)C1CC1",
+        "formula": "C12H22O2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)(CC)O",
+          "formula": "C15H30O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(O)(CC)CC",
+        "graph": "CCCCCCCCOC(=O)C(O)(CC)CC",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(CO)CO",
+          "formula": "C12H26O4"
+        },
+        "smiles": "CCCCCCCCOC(CO)CO",
+        "graph": "CCCCCCCCOC(CO)CO",
+        "formula": "C11H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "known"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)CC(O)C(C)(C)C",
+          "formula": "C17H36O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)CC(O)C(C)(C)C",
+        "graph": "CCCCCCCCOC(=O)CC(O)C(C)(C)C",
+        "formula": "C15H30O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)OCC",
+          "formula": "C15H30O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)OCC",
+        "graph": "CCCCCCCCOC(=O)C(CC)OCC",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(C)(CC)CO",
+          "formula": "C15H30O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(C)(CC)CO",
+        "graph": "CCCCCCCCOC(=O)C(C)(CC)CO",
+        "formula": "C14H28O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+          "formula": "C18H38O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(C)(C)CO",
+        "formula": "C16H32O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)CO",
+          "formula": "C17H36O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)CO",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)CO",
+        "formula": "C16H32O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+          "formula": "C19H40O3"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+          "formula": "C18H38O4"
+        },
+        "smiles": "CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+        "graph": "CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC",
+        "formula": "C18H36O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "foamers",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Hypothetical foaming surfactant candidates with an uninterrupted aliphatic carbon chain of at least eight carbons and an oxygen-containing polar head. Omit separate counterions.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CCCCCCCCOCC(N)=O; CCCCCCCCOCCO; CCCCCCCCOCC(=O)O; CCCCCCCCOC(N)=O; CCCCCCCCOCC(C)O; CCCCCCCCOCCOCCO; CCCCCCCCOCC(=O)NCC; CCCCCCCCOCC(=O)OC; CCCCCCCCOCCOCC; CCCCCCCCOCC(=O)OCC; CCCCCCCCOC(C)O; CCCCCCCCOCCC(C)O; CCCCCCCCOC(=O)CC(C)(C)O; CCCCCCCCOCC(C)(C)CO; CCCCCCCCOC(=O)CCC(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(C)(C)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCOC(=O)C(CC)C(CC)CCO; CCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(C)(C)CO; CCCCCCCCCCOC(=O)CCC(O)CC; CCCCCCCCCCOC(=O)C(O)(CC)CC; CCCCCCCCCCOC(=O)C(C)(C)C(O)CC; CCCCCCCCCCOC(=O)C(CC)C(C)(C)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)CO; CCCCCCCCCCOC(=O)C(CC)C(CC)C(C)(C)O; CCCCCCCCCCOC(=O)C(CC)C(CC)C(O)CC; CCCCCCCCCCOC(=O)C(CC)(CC)CCO; CCCCCCCCOC(=O)C(C)(C)O; CCCCCCCCOC(=O)CC(C)O; CCCCCCCCOC(=O)C(C)(O)CC; CCCCCCCCOC(=O)C(C)(C)CCO; CCCCCCCCOC(=O)CC(C)(C)CO; CCCCCCCCOC(=O)C(C)(CC)CO; CCCCCCCCOC(=O)CC(C)(O)CC; CCCCCCCCOC(=O)C(C)(C)CC(C)O; CCCCCCCCOC(=O)CC(C)(C)CCO; CCCCCCCCOC(=O)CO; CCCCCCCCOCCOCC(N)=O; CCCCCCCCOCO; CCCCCCCCOC(O)C(O)C(O)C(O)CO; CCCCCCCCOC(=O)CC(O)C(C)O; CCCCCCCCOC(=O)C1CC1; CCCCCCCCOC(=O)C(O)(CC)CC; CCCCCCCCOC(CO)CO; CCCCCCCCOC(=O)CC(O)C(C)(C)C; CCCCCCCCOC(=O)C(CC)OCC\nPrevious rejection reasons: {'pubchem_known': 21, 'wrong_class': 13, 'invalid_SMILES': 1, 'duplicate': 14}. Correct these issues.\nUse a continuous non-ring aliphatic chain of at least eight carbons attached to a polar oxygen-containing head group. Explore varied oxygen-containing head groups, not merely different chain lengths.",
+    "response": "{\"molecules\":[{\"smiles\":\"CCCCCCCCCOCCOCC=O\",\"formula\":\"C10H18O4\"},{\"smiles\":\"CCCCCCCCCOCC(=O)OC\",\"formula\":\"C10H18O4\"},{\"smiles\":\"CCCCCCCCCOC(=O)C(C)O\",\"formula\":\"C10H18O4\"},{\"smiles\":\"CCCCCCCCCOC(=O)CO\",\"formula\":\"C9H16O4\"},{\"smiles\":\"CCCCCCCCCOCC(O)C=O\",\"formula\":\"C9H16O4\"},{\"smiles\":\"CCCCCCCCCOCCOCC(=O)O\",\"formula\":\"C10H18O5\"},{\"smiles\":\"CCCCCCCCCOC(O)CO\",\"formula\":\"C9H18O4\"},{\"smiles\":\"CCCCCCCCCOCC(=O)N\",\"formula\":\"C9H17NO2\"},{\"smiles\":\"CCCCCCCCCOCC(=O)C=O\",\"formula\":\"C9H16O4\"},{\"smiles\":\"CCCCCCCCCOCC(O)C(O)C=O\",\"formula\":\"C10H18O5\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCCOCC=O",
+          "formula": "C10H18O4"
+        },
+        "smiles": "CCCCCCCCCOCCOCC=O",
+        "graph": "CCCCCCCCCOCCOCC=O",
+        "formula": "C13H26O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCC(=O)OC",
+          "formula": "C10H18O4"
+        },
+        "smiles": "CCCCCCCCCOCC(=O)OC",
+        "graph": "CCCCCCCCCOCC(=O)OC",
+        "formula": "C12H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOC(=O)C(C)O",
+          "formula": "C10H18O4"
+        },
+        "smiles": "CCCCCCCCCOC(=O)C(C)O",
+        "graph": "CCCCCCCCCOC(=O)C(C)O",
+        "formula": "C12H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOC(=O)CO",
+          "formula": "C9H16O4"
+        },
+        "smiles": "CCCCCCCCCOC(=O)CO",
+        "graph": "CCCCCCCCCOC(=O)CO",
+        "formula": "C11H22O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCC(O)C=O",
+          "formula": "C9H16O4"
+        },
+        "smiles": "CCCCCCCCCOCC(O)C=O",
+        "graph": "CCCCCCCCCOCC(O)C=O",
+        "formula": "C12H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCCOCC(=O)O",
+          "formula": "C10H18O5"
+        },
+        "smiles": "CCCCCCCCCOCCOCC(=O)O",
+        "graph": "CCCCCCCCCOCCOCC(=O)O",
+        "formula": "C13H26O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOC(O)CO",
+          "formula": "C9H18O4"
+        },
+        "smiles": "CCCCCCCCCOC(O)CO",
+        "graph": "CCCCCCCCCOC(O)CO",
+        "formula": "C11H24O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCC(=O)N",
+          "formula": "C9H17NO2"
+        },
+        "smiles": "CCCCCCCCCOCC(N)=O",
+        "graph": "CCCCCCCCCOCC(N)=O",
+        "formula": "C11H23NO2",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCC(=O)C=O",
+          "formula": "C9H16O4"
+        },
+        "smiles": "CCCCCCCCCOCC(=O)C=O",
+        "graph": "CCCCCCCCCOCC(=O)C=O",
+        "formula": "C12H22O3",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CCCCCCCCCOCC(O)C(O)C=O",
+          "formula": "C10H18O5"
+        },
+        "smiles": "CCCCCCCCCOCC(O)C(O)C=O",
+        "graph": "CCCCCCCCCOCC(O)C(O)C=O",
+        "formula": "C13H26O4",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "GPT",
+    "model": "openai/gpt-4.1-mini",
+    "topic": "penicillins",
+    "stage": "refinement",
+    "requested": 10,
+    "prompt": "Generate exactly 10 distinct candidates. Topic: Penicillin-like analogues. Preserve the penam scaffold, beta-lactam ring, sulfur ring, carboxylic acid, stereochemistry and acylamino group. Vary only the acyl side chain.\nVary substituents and functional groups, not just SMILES notation. Check the formula and ring closures.\nAvoid these previous structures: CC(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(F)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(Cl)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)(C)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)C#CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)c1ccccc1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(=O)O)C(=O)N2[C@H]1C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(N)=O)C(=O)N2[C@H]1C(=O)O; CC(C)(C)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CC(O)CO)C(=O)N2[C@H]1C(=O)O; CCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; COCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C#N)CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; C[C@H](N=C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; C=C(C#N)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C)CCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC=CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC(C=O)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O; CC1(C)S[C@@H]2[C@H](NC(=O)CCC=O)C(=O)N2[C@H]1C(=O)O\nPrevious rejection reasons: {'pubchem_known': 4}. Correct these issues.\nUse the penicillin scaffold CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O as a reference. Preserve its stereochemistry and rings. Propose varied carbon-containing acyl side chains; do not copy the reference.",
+    "response": "{\"molecules\":[{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(Cl)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H17ClN2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(F)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H17FN2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(OC)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H21N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3cccnc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C14H16N3O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(C#N)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H16N3O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(CF3)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H18F3N2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccco3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C14H17N2O5S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3cccc(Br)c3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H17BrN2O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccccc3C#N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H16N3O4S\"},{\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(C=O)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H17N2O5S\"}]}",
+    "records": [
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(Cl)cc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C16H17ClN2O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(Cl)cc3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3ccc(Cl)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C17H19ClN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(F)cc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C16H17FN2O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(F)cc3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3ccc(F)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C17H19FN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(OC)cc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C17H21N2O5S"
+        },
+        "smiles": "COc1ccc(CCC(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O)cc1",
+        "graph": "COc1ccc(CCC(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)cc1",
+        "formula": "C18H22N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ],
+        "pubchem": "not_found"
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3cccnc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C14H16N3O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3cccnc3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3cccnc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H19N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(C#N)cc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C16H16N3O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(C#N)cc3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3ccc(C#N)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C18H19N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(CF3)cc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C17H18F3N2O4S"
+        },
+        "smiles": null,
+        "graph": null,
+        "formula": null,
+        "parses": false,
+        "formula_ok": false,
+        "errors": [
+          "invalid_SMILES"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccco3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C14H17N2O5S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccco3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3ccco3)C(=O)N2C1C(=O)O",
+        "formula": "C15H18N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3cccc(Br)c3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C16H17BrN2O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3cccc(Br)c3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3cccc(Br)c3)C(=O)N2C1C(=O)O",
+        "formula": "C17H19BrN2O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccccc3C#N)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C17H16N3O4S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccccc3C#N)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3ccccc3C#N)C(=O)N2C1C(=O)O",
+        "formula": "C18H19N3O4S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      },
+      {
+        "item": {
+          "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(C=O)cc3)C(=O)N2[C@H]1C(=O)O",
+          "formula": "C16H17N2O5S"
+        },
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccc(C=O)cc3)C(=O)N2[C@H]1C(=O)O",
+        "graph": "CC1(C)SC2C(NC(=O)CCc3ccc(C=O)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C18H20N2O5S",
+        "parses": true,
+        "formula_ok": false,
+        "errors": [
+          "wrong_formula"
+        ]
+      }
+    ]
+  }
+]

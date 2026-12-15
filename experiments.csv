@@ -1,0 +1,7 @@
+provider,model,topic,requested,received,valid,parses,formula_ok,unique,validity_%,uniqueness_%,passed_structure,unique_structure,parses_%,formula_ok_%,formula_ok_valid_%,wrong_formula,invalid_SMILES,wrong_class,multiple_components,missing
+GPT,openai/gpt-4.1-mini,penicillins,30,30,30,30,0,19,100.0,63.33,0,0,100.0,0.0,0.0,30,0,30,0,0
+Qwen,qwen/qwen3.5-9b,penicillins,30,22,20,20,0,17,66.67,85.0,0,0,66.67,0.0,0.0,20,2,20,0,8
+GPT,openai/gpt-4.1-mini,spices,30,30,30,30,5,30,100.0,100.0,30,30,100.0,16.67,16.67,25,0,0,0,0
+Qwen,qwen/qwen3.5-9b,spices,30,30,28,28,1,27,93.33,96.43,28,27,93.33,3.33,3.57,27,2,0,0,0
+GPT,openai/gpt-4.1-mini,foamers,30,29,28,28,3,22,93.33,78.57,16,12,93.33,10.0,10.71,25,1,12,0,1
+Qwen,qwen/qwen3.5-9b,foamers,30,29,29,29,0,28,96.67,96.55,29,28,96.67,0.0,0.0,29,0,0,0,1
